@@ -1,7 +1,7 @@
 # CytoEDA · 合成生物学基因逻辑电路 EDA 工作台
 
 > **Synthetic Biology Circuit EDA & Stochastic Dynamics Workbench**  
-> 在线体验：**[https://cytoeda.fates.cloud/](https://cytoeda.fates.cloud/)** · 版本：`v0.8.1` · 协议：[MIT License](LICENSE)
+> 在线体验：**[https://cytoeda.fates.cloud/](https://cytoeda.fates.cloud/)** · 版本：`v0.8.1` · 协议：[MIT License](LICENSE) · 语言：**简体中文** | [English](README.en.md)
 
 **CytoEDA** 是一个面向合成生物学基因逻辑电路设计自动化（Bio-EDA）的全栈科研工作台，打通了 **2–3 变量布尔逻辑综合 → 交互式 CAD 画布编辑 → MIT Cello UCF 真实正交阻遏元件分配 → 宿主资源约束非线性 ODE 与精确 PCG64 Gillespie 随机仿真 → 瓶颈灵敏度诊断与 SBOL 基因构建蓝图**的完整链路，同时内置 **Repressilator 三阻遏环周期振荡**与 **RegulonDB 大肠杆菌 K-12 天然调控网络**实时浏览器。
 
