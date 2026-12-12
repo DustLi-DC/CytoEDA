@@ -1,0 +1,181 @@
+/* Desktop proportions follow the reference workspace. */
+.production{zoom:var(--density);height:calc(100dvh / var(--density));min-height:640px;--line:#c8d1da;--teal:#10756d;--ink:#111f30;--gap:12px;color:#111f30;background:#f7f9fb}
+.production .logicBody{--end:min(var(--studio-right),42%);--start:var(--studio-left)}
+.production .studioTop{padding:0 17px;min-height:59px;gap:14px;z-index:12}
+.production .studioTop h1{font-size:21px;letter-spacing:-.3px;gap:7px}
+.production .studioTop h1 svg{width:27px;height:27px}
+.production .studioTop code{font-family:inherit;font-size:11px;letter-spacing:0}
+.production .presetStrip{padding:3px;box-shadow:0 2px 3px #15344b0a}
+.production .studioActions{gap:7px}
+.production .studioActions button.myGraphs span,.production .studioActions button.loadNet span{display:none}
+.production .studioActions button:is(.myGraphs,.loadNet,.share){padding:6px 7px}
+.production .studioTop .walkInputs{height:34px;min-height:34px;font-size:13px;padding:0 12px;order:-1}
+.production .studioActions .downloadMenu summary{background:white;color:#1c2c40;border:1px solid #b9c7d3;min-height:34px;height:34px}
+.production .studioActions .downloadMenu summary:hover{color:var(--teal)}
+.production .logicGroup.offTab{display:none}
+.production .logicLeft{border-color:#c3cdd7;display:flex;flex-direction:column}
+.production.leftClosed .logicLeft{display:none}
+.production .shelfHead{padding:19px 15px 0}
+.shelfHead h2{font-size:15px}
+.shelfTabs{margin-top:12px;display:flex;border-bottom:1px solid #c5d0d9}
+.production .logicLeft .shelfTabs button[data-tab]{flex:1;min-width:0;padding:7px 4px;border:0;background:none;border-radius:0;color:#273447;font-size:13px;font-weight:400;min-height:31px}
+.production .logicLeft .shelfTabs button[aria-pressed=true]{color:#116f66;box-shadow:0 2px 0 #10756d;font-weight:650}
+.production .logicLeft .catalog{display:flex;flex:1;min-height:395px;flex-direction:column}
+.nodeSearch{display:flex;align-items:center;padding:6px 8px;gap:6px;border:1px solid #bdc9d4;border-radius:7px;margin:13px 15px;color:#67788e}
+.nodeSearch:focus-within{outline:2px solid #218c81}
+.nodeSearch input{border:0;outline:0;min-width:0;width:100%;cursor:text;color:#20344c;font-family:inherit}
+.nodeShelf{container-type:size;overflow:auto;min-height:100px;flex:1;scrollbar-width:thin;border-top:1px solid var(--line);padding:11px 14px 0}
+.nodeShelf>small{display:block;margin-bottom:7px;color:#405068}
+.production .logicLeft .nodeShelf button.part{font-size:12px;display:flex;flex-direction:column;justify-content:space-between;align-items:stretch;gap:0;min-height:clamp(82px,25cqh - 14px,115px);text-align:start;border:1px solid #bbc7d2;background:white;color:#3f4d61;width:100%;padding:7px 11px;border-radius:7px;margin-bottom:8px;box-shadow:0 2px 3px #293b520c}
+.production .logicLeft .nodeShelf button.part:is(:hover,[aria-pressed=true]){border-color:#309387;background:#f4fcfa}
+.partTop,.partBottom,.inputBank label span{display:flex;justify-content:space-between;align-items:center}
+.partTop{height:21px}
+@container (min-height: 516px){.production .logicLeft .nodeShelf button.part{min-height:calc(20cqh - 13px)}}
+.partTop strong{font-size:13px;color:#0e1a29}
+.part>span:nth-child(2){display:block;line-height:19px}
+.partBottom{margin-top:5px}
+.partBottom code{font-size:11px;padding:2px 7px;border:1px solid #cbd5df;background:#f5f7fa;border-radius:10px}
+.inputBank{border:1px solid #c0cad5;border-radius:7px;margin:8px 14px 14px;padding:13px 11px 15px;background:white;box-shadow:0 2px 5px #15374b09}
+.inputBank h2{font-size:13px}
+.inputBank label{margin-top:13px;display:block;font-size:12px;color:#475a70}
+.inputBank b{font:600 13px var(--mono);color:#102537}
+.inputBank input[type=range]{margin:11px 0 0;width:100%;height:5px}
+.production input[type=range]::-webkit-slider-thumb{background:white;border:2px solid var(--teal);width:15px;height:15px}
+.production .logicMid{position:relative}
+.production .logicCanvas{background:radial-gradient(#c9d4de .9px,transparent 1px) center/16px 16px,#f8fafc}
+.production .logicHUD{top:13px;padding:7px 11px;gap:6px;font-size:12px;border-radius:6px;border-color:#bcc7d3;box-shadow:0 2px 4px #1121360c}
+.production .logicHUD b{font-weight:500}
+.production .netTools{position:absolute;top:12px;inset-inline:10px;z-index:2;display:flex;background:none;padding:0;border:0;pointer-events:none;gap:2px}
+.production .netTools button:not(.primary,.targetBit,.zoom button,.truth td button){pointer-events:auto;width:28px;height:30px;min-height:0;padding:0;color:#384e65;border:1px solid #d1dbe4;background:white}
+.production .netTools .relayout span,.production .netTools code{display:none}
+.production .netTools button:disabled{opacity:.5}
+.production .net{height:calc(100% - 142px);top:44px}
+.production .netFoot{bottom:62px;inset-inline:13px}
+.production .netBits{gap:4px}
+.production .logicCanvas .netBits button:not(.primary,.targetBit,.zoom button,.truth td button){padding:3px 8px;min-height:29px}
+.production .nodeBase{stroke:#acb9c6;stroke-width:1.15}
+.production .chosenNode .nodeBase{stroke:#6ba9a4;stroke-width:1.6}
+.production .logicNode:hover .nodeBase{stroke:#14786e}
+.production .socket .contact{stroke-width:1.6}
+.production .sequence{position:absolute;inset-inline:12px;bottom:11px;display:flex;gap:6px;align-items:center;background:white;border-radius:7px;padding:4px 8px;border:1px solid #bcc8d5;box-shadow:0 2px 5px #142a4412;font:13px var(--mono)}
+.production .sequence input{min-width:22px;flex:1}
+.production .logicMid .sequence button:not(.primary,.targetBit,.zoom button,.truth td button){border:0;background:none;padding:4px;min-height:30px}
+.production .sequence button.playSequence svg{fill:currentColor;width:15px}
+.production .sequence .sequenceSpeed{border-inline-start:1px solid #dee5ea!important;border-radius:0;padding-inline:9px!important}
+.production .sequence span{white-space:nowrap}
+.production .logicMid .sequence button[aria-pressed=true]{color:#087566}
+.production .logicNote{position:absolute;bottom:103px;left:50%;transform:translateX(-50%);border:1px solid var(--line);border-radius:8px;min-width:210px;z-index:2;box-shadow:0 3px 5px #23435f18}
+.production .logicNote:not(.warning,.connecting){display:none}
+.production .logicRight{padding:var(--gap);gap:var(--gap);background:#f7f9fb;scrollbar-width:thin;container-type:inline-size}
+.production .logicRight .card{border-radius:8px;border-color:#c4ced9;box-shadow:0 2px 4px #2132450b;padding:11px 13px;gap:7px}
+.production .logicRight h2{font-size:13px}
+.production .signals{height:calc((100dvh / var(--density) - 106px)*.393);min-height:174px}
+.production .signalViewport{flex:1;min-height:0;max-height:none}
+.production .signals .signalViewport svg{height:100%;width:100%;max-height:none}
+.production .signals .stateMatrix svg{height:auto}
+.production .signals small{display:none}
+.production .logicRight .signals h2 .toggleView{font-size:11px;padding:3px 5px}
+.production .logicRight .truth{gap:5px;min-height:calc((100dvh / var(--density) - 106px)*.294);padding:9px 12px}
+.production .logicRight .truthTitle button.fromTable{margin-inline-start:auto;font-size:11px;min-height:24px;padding:3px 7px}
+.production .truth .verification{order:3;display:flex;gap:9px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--border);padding-top:5px}
+.production .verification .totals{display:flex;gap:8px;font-size:11px;padding:0;border:none}
+.production .verification .totals div{display:flex;flex-direction:row;gap:4px;align-items:center;padding-inline-start:6px}
+.production .verification .totals strong,.production .verification h2 b{font:600 12px var(--mono);margin:0}
+.production .verification h2{font-size:12px;gap:4px}
+.production .verification h2 svg{width:14px}
+.production .truth table{flex:1}
+.production .truth :is(th,td){height:25px;font-size:12px;padding:1px 2px}
+.production .truth td button{padding:2px;font-size:12px}
+.production .truth .targetBit{border:none;background:transparent;text-decoration:underline dotted #90adc1;text-underline-offset:3px;color:#2e4055}
+.passBadge,.failBadge{display:inline-flex;align-items:center;gap:4px;padding:2px 7px;border:1px solid #8bcab5;border-radius:18px;background:#e3f8f0;color:#16644d;font:11px "Segoe UI","Microsoft YaHei",sans-serif}
+.failBadge{background:#fdebf0;color:#a02248;border-color:#e6a5b9}
+.passBadge svg,.failBadge svg{width:12px;height:12px}
+.diagnostics{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--gap);height:calc((100dvh / var(--density) - 130px)*.313);min-height:153px}
+.production .diagnostics .card{padding:10px 11px;gap:4px}
+.production .diagnostics h2{font-size:12px;min-height:20px;justify-content:space-between}
+.production .diagnostics button.contrastMini{min-height:20px;border:none;padding:1px}
+.production .diagnostics .contrastMini svg{height:15px;width:15px}
+.production .diagnostics small{font-size:11px;text-align:center;color:#445972}
+.flipMap{flex:1;display:grid;gap:3px;direction:ltr;align-items:stretch;font:11px var(--mono);min-height:0}
+.flipMap span{margin:auto}
+.production .diagnostics .flipMap button:not(.primary,.targetBit,.zoom button,.truth td button){min-width:0;min-height:0;padding:0;border-radius:1px;border:0;font-size:11px;line-height:1}
+.production .flipMap button[aria-pressed=true]{box-shadow:inset 0 0 0 1px #0c3f48,inset 0 0 0 3px white}
+.lights>svg{width:100%;flex:1;min-height:0}
+.production .logicRight .reasonCard{flex:none}
+@media(min-width:1281px) and (max-width:1580px){
+ .production .presetStrip button[data-case],.production .viewStrip button[aria-pressed]{font-size:12px!important;padding-inline:8px!important}
+ .production .studioTop{gap:8px;padding-inline:13px}
+ .production .studioTop code{font-size:10px}
+}
+@media(max-width:1330px){.production .studioTop h1 code{display:none}}
+@media(max-width:1190px){.production .studioTop .viewStrip{display:none}}
+@media(max-width:1280px){
+ .production .logicBody{--start:0px}
+ .production .logicLeft{z-index:15}
+ .production .panelOverlay{z-index:14}
+}
+@media(max-width:1110px){.production .logicHUD span{display:none}}
+@media(max-width:960px){
+ .production .studioTop{padding:8px}
+ .production .logicHUD{top:57px}
+ .production .net{top:95px;height:calc(100% - 168px)}
+ .production .logicRight{--gap:8px}
+ .production .diagnostics .card{padding:6px}
+ .production .diagnostics small{font-size:10px}
+}
+@media(max-width:780px){
+ .production{height:auto}
+ .production .logicBody{display:flex}
+ .production .logicLeft{z-index:17}
+ .production .logicMid{min-height:490px}
+ .production .logicRight .card{min-height:0}
+ .production .logicRight .signals{height:236px}
+ .production .diagnostics{height:215px}
+}
+@media(max-width:620px){
+ .production .studioTop{padding:10px;gap:8px}
+ .production .studioTop .walkInputs{font-size:12px;padding-inline:7px}
+ .production .logicMid{min-height:425px}
+ .production .sequence{gap:0;inset-inline:6px;padding:3px 6px}
+ .production .sequence .sequenceSpeed{padding-inline:5px!important}
+ .production .sequence span{font-size:11px;padding:0 3px}
+ .production .netFoot{bottom:57px}
+ .production .logicRight .truthTitle button.fromTable{font-size:10px}
+ .production .diagnostics h2{font-size:11px}
+ .production .netTools{inset-inline:8px}
+ .production .studioActions .downloadMenu summary{padding-inline:7px}
+}
+@media(max-height:760px) and (min-width:961px){
+ .production .logicRight{--gap:9px}
+ .production .logicRight .truth{padding:7px 12px}
+ .production .truth :is(th,td){height:22px}
+}
+.production .diagnostics .lights svg g[tabindex]:focus-visible{outline:1px solid white}
+.production .diagnostics .flipMap{grid-auto-rows:minmax(0,1fr)}
+@media(min-width:961px) and (max-width:1310px){html:not([lang=zh-CN]) .production .studioTop .viewStrip{display:none}}
+@media(max-width:780px){.production .diagnostics{height:210px}}
+@media(min-width:1281px){
+ .production .studioTop h1{font-size:19px}
+ .production .studioTop code{font-size:10px}
+ .logicLab.production .studioTop .presetStrip button[aria-pressed]:not(.primary,.targetBit,.zoom button,.truth td button){font-size:12px;min-height:22px;padding:3px 9px}
+ .production .studioTop .studioActions :is(button.walkInputs,summary,button.pickLanguage,button.share,button.myGraphs,button.loadNet){font-size:12px;height:29px;min-height:29px;padding-block:4px}
+ .production .studioTop .pickLanguage .langCode{display:inline}
+ .production .studioTop .pickLanguage .langName{display:none}
+ html[lang=zh-CN] .production .studioTop .pickLanguage .langName{display:inline}
+ html[lang=zh-CN] .production .studioTop .pickLanguage .langCode{display:none}
+ .production .studioTop .languageOptions{width:166px;padding:5px}
+ .production .studioTop .languageOptions button[role=option]{min-height:26px;padding:6px 9px;font-size:12px}
+ .production .studioTop .languageOptions small{font-size:10px;padding:6px}
+ .production .logicRight{padding-inline:15px}
+ .production .studioTop .languageOptions button[role=option]:focus-visible{outline:1px solid #168778;outline-offset:-1px}
+ .production .shelfHead{padding-top:15px}
+ .production .shelfHead h2{font-size:14px}
+ .production .shelfTabs{margin-top:9px}
+ .production .nodeSearch{padding:5px 8px;margin:12px 15px}
+ .production .logicHUD{font-size:11.5px;padding:6px 10px}
+}
+@media(min-width:1581px){
+ .production .studioTop .presetStrip{padding:2px}
+ .production .studioTop .languageOptions{width:154px}
+ .production .studioTop .languageOptions button[role=option]{padding:5px 7px;font-size:11px}
+}

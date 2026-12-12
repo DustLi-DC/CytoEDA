@@ -1,0 +1,33 @@
+{
+  "name": "cytoeda",
+  "version": "0.8.1",
+  "description": "CytoEDA interactive analysis workbench",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build && node standalone.mjs && node deploy/manifest.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "data:build": "node backend/buildLogic.mjs",
+    "data:fixtures": "node backend/build.mjs",
+    "dev:fixtures": "npm run data:fixtures && vite --mode fixtures --host 127.0.0.1",
+    "build:fixtures": "npm run data:fixtures && vite build --mode fixtures --outDir dev-dist && node standalone.mjs fixtures",
+    "prebuild": "npm run data:build",
+    "test": "node tests/run-tests.mjs",
+    "benchmark": "python science/logic_audit.py && node science/trace.mjs",
+    "benchmark:fixtures": "npm run data:fixtures && node science/benchmark.mjs && python science/audit.py",
+    "prebenchmark": "npm run data:build"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "lucide-react": "^1.90.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "license": "MIT"
+}

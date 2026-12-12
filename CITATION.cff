@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "CytoEDA: interactive analysis workbench"
+message: "Please cite the software version and include the digital logic graph when reporting results."
+type: software
+authors:
+  - name: "CytoEDA contributors"
+version: "0.8.1"
+date-released: 2026-12-12
+license: MIT

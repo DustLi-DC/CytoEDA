@@ -1,0 +1,16 @@
+[
+  {
+    "key": "Nielsen2016",
+    "type": "published_summary",
+    "title": "Genetic circuit design automation",
+    "citation": "Nielsen A A K, Der B S, Shin J, et al. Science, 2016, 352(6281): aac7341.",
+    "doi": "10.1126/science.aac7341",
+    "url": "https://www.nist.gov/publications/genetic-circuit-design-automation",
+    "locator": "NIST · Abstract 第 2 段",
+    "checked": "2026-12-12",
+    "metrics": [
+      {"label":"符合预期的电路","count":45,"total":60,"unit":"电路"},
+      {"label":"符合预期的输出状态","percent":92,"unit":"输出状态"}
+    ]
+  }
+]

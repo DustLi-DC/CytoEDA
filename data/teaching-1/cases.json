@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "teaching-1",
+  "published": "2026-12-12",
+  "origin": "teaching_fixture",
+  "access": "offline_seed",
+  "rule": {"id":"end-frame-1","low":0.30,"high":0.70},
+  "cases": [
+    {
+      "id":"or","code":"C01","name":"OR 级联","desc":"二级或逻辑","expr":"Y = A ∨ B","type":"OR",
+      "truth":"0111","end":[0.16,0.82,0.57,0.91],"start":1
+    },
+    {
+      "id":"nor","code":"C02","name":"NOR 单门","desc":"单级或非逻辑","expr":"Y = ¬(A ∨ B)","type":"NOR",
+      "truth":"1000","end":[0.86,0.26,0.36,0.11],"start":0
+    },
+    {
+      "id":"xor","code":"C03","name":"XOR 组合","desc":"异或逻辑","expr":"Y = A ⊕ B","type":"XOR",
+      "truth":"0110","end":[0.08,0.78,0.89,0.21],"start":2
+    },
+    {
+      "id":"wave","code":"C04","name":"周期信号","desc":"振荡演示","expr":"Y(t)","type":"WAVE","start":0
+    }
+  ],
+  "playback":{
+    "profile":[0,0.035,0.105,0.28,0.48,0.67,0.82,0.9,0.94,0.96,0.98,1,1,1,1,1,1,1,1,1,1],
+    "jitter":[0,0.01,-0.018,0.01,0.048,-0.01,0.02,-0.013,0.032,0.036,-0.016,0.027,-0.043,0.022,0.018,-0.028,0.012,0.034,-0.019,-0.01,0],
+    "intro":[0.96,0.04],
+    "wave":{"center":0.5,"amplitude":0.36,"cycles":3,"offset":0.34}
+  }
+}

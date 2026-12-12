@@ -1,0 +1,6 @@
+data/** text eol=lf
+*.db binary
+*.png binary
+*.csv text eol=lf
+*.sh text eol=lf
+*.service text eol=lf

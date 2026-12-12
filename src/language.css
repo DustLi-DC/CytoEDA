@@ -1,0 +1,53 @@
+.lang{width:86px;border:1px solid #d7e3ea;border-radius:6px;height:31px;background:white;color:#405970;padding:0 5px;font:12px "Segoe UI","Microsoft YaHei UI",sans-serif}
+[dir=rtl] .drawer aside,[dir=rtl] .app.drawer aside{left:auto;right:0}
+[dir=rtl] .brand,[dir=rtl] .plot,[dir=rtl] .drawing,[dir=rtl] .scale,[dir=rtl] .labels,[dir=rtl] .metrics strong,[dir=rtl] .version,[dir=rtl] code,[dir=rtl] .record-table b,[dir=rtl] .record-scroll dd,[dir=rtl] .stat-table td,[dir=rtl] .break-body strong,[dir=rtl] .timeline,[dir=rtl] .canvasTools,[dir=rtl] .settings input,[dir=rtl] .widthControl b{direction:ltr;unicode-bidi:isolate}
+[dir=rtl] .example,[dir=rtl] .saved-link{text-align:right}
+[dir=rtl] .example>svg{margin-right:auto;margin-left:0;transform:scaleX(-1)}
+[dir=rtl] .metrics>div+div{padding:0 6% 0 0;border-right:1px solid var(--border);border-left:0}
+[dir=rtl] .countgrid b{margin-left:0;margin-right:auto}
+[dir=rtl] .countgrid span i{margin:0 0 0 6px}
+[dir=rtl] .lang{font-size:14px}
+html:not([lang=zh-CN]) .record-table code:before{content:none}
+html:not([lang=zh-CN]) .example{padding-inline:8px;gap:8px;white-space:normal}
+html:not([lang=zh-CN]) .break-body small{line-height:1.3}
+html:not([lang=zh-CN]) .stat-table :is(td,th){padding-inline:4px;font-size:12px}
+html:not([lang=zh-CN]) .head{gap:8px}
+@media(max-width:1120px){header{gap:10px}.product,.product+.divider{display:none}header>.divider:first-of-type{display:none}}
+@media(max-width:820px){.header-save span,.guideBtn span,.full{display:none}}
+@media(max-width:570px){
+ header{gap:6px}
+ .lang{width:66px;font-size:11px;padding:0 1px}
+ header .brand{font-size:17px}
+ header .brand svg{width:25px;margin-right:3px}
+ .guideBtn{padding:3px}
+ .demo{font-size:10px;padding:4px}
+ html:not([lang=zh-CN]) .bar h1{font-size:16px}
+ html:not([lang=zh-CN]) .bar button{font-size:12px;padding-inline:6px}
+ .records nav{gap:7px}
+ .records nav button{white-space:normal;padding:3px;font-size:12px}
+ .records .origin-title{flex-wrap:wrap}
+ .visuals .head h2{font-size:14px}
+ .stat-table .head small{display:none}
+ .chart .head{gap:6px}
+ .legend{font-size:11px;gap:3px}
+ .legend:before{width:10px}
+}
+@media(max-width:388px){
+ .demo{font-size:0;gap:0;padding:5px}
+ .demo .lucide-flask-conical{display:block}
+ header{padding-inline:6px;gap:3px}
+ .bar .primary svg,.bar .analysisBtn svg{display:none}
+ .bar .switch button{font-size:11px!important;padding-inline:5px!important}
+ .head h2{font-size:13px}
+ .body{padding-inline:10px}
+ .visuals small{font-size:11px}
+ .metrics>div+div{padding-left:4%}
+ .metrics strong{font-size:16px}
+ .reason{margin-top:12px;padding:6px;font-size:11px}
+ .records .origin-meta dl{grid-template-columns:68px 1fr}
+ .records .origin-meta dd{overflow-wrap:anywhere}
+ .records .inline-field button{padding:0 8px}
+}
+.graph svg,.drawing,.plot{direction:ltr;unicode-bidi:isolate}
+.app:has(.analysis) aside{position:static;height:auto;align-self:stretch}
+@media(max-width:1280px){.app.drawer:has(.analysis) aside{position:fixed;height:100dvh}}

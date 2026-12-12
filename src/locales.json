@@ -1,0 +1,1616 @@
+{
+ "抽样设置": [
+  "Sampling",
+  "Échantillonnage",
+  "Muestreo",
+  "أخذ العينات"
+ ],
+ "重复次数": [
+  "Repetitions",
+  "Répétitions",
+  "Repeticiones",
+  "التكرارات"
+ ],
+ "随机种子": [
+  "Seed",
+  "Graine",
+  "Semilla",
+  "البذرة"
+ ],
+ "误差半宽": [
+  "Error radius",
+  "Demi-largeur",
+  "Semiancho",
+  "هامش الخطأ"
+ ],
+ "种子范围 0–4294967295": [
+  "Seed range 0–4294967295",
+  "Graine de 0 à 4294967295",
+  "Semilla de 0 a 4294967295",
+  "البذرة من 0 إلى 4294967295"
+ ],
+ "逐输入统计": [
+  "By input",
+  "Par entrée",
+  "Por entrada",
+  "حسب المدخل"
+ ],
+ "末帧读数 · 均匀误差": [
+  "Endpoint · uniform error",
+  "Valeur finale · erreur uniforme",
+  "Valor final · error uniforme",
+  "القيمة النهائية · خطأ منتظم"
+ ],
+ "输入": [
+  "Input",
+  "Entrée",
+  "Entrada",
+  "مدخل"
+ ],
+ "末帧": [
+  "Final",
+  "Fin",
+  "Final",
+  "النهاية"
+ ],
+ "失败 / 有效": [
+  "Failed / valid",
+  "Échecs / valides",
+  "Fallos / válidos",
+  "فشل / صالح"
+ ],
+ "失败率": [
+  "Failure rate",
+  "Taux d’échec",
+  "Tasa de fallo",
+  "نسبة الفشل"
+ ],
+ "95% Wilson 区间": [
+  "95% Wilson CI",
+  "IC Wilson 95 %",
+  "IC Wilson 95 %",
+  "فاصل ويلسون 95٪"
+ ],
+ "理论值": [
+  "Exact",
+  "Théorie",
+  "Teoría",
+  "النظري"
+ ],
+ "结果分解": [
+  "Breakdown",
+  "Répartition",
+  "Desglose",
+  "التفصيل"
+ ],
+ "通过": [
+  "Pass",
+  "Réussi",
+  "Cumple",
+  "نجاح"
+ ],
+ "灰区": [
+  "Gray",
+  "Gris",
+  "Gris",
+  "رمادي"
+ ],
+ "反向": [
+  "Reversed",
+  "Inversé",
+  "Inverso",
+  "معكوس"
+ ],
+ "无效": [
+  "Invalid",
+  "Invalide",
+  "Inválido",
+  "غير صالح"
+ ],
+ "灰区与反向均计为失败，无效项不计入分母。": [
+  "Gray and reversed readings count as failures. Invalid readings are excluded.",
+  "Les valeurs grises et inversées comptent comme échecs. Les invalides sont exclues.",
+  "Los valores grises e inversos cuentan como fallos. Se excluyen los inválidos.",
+  "تعد القيم الرمادية والمعكوسة فشلاً وتستبعد القيم غير الصالحة."
+ ],
+ "本次未观察到失败。区间上限": [
+  "No observed failures. Upper bound:",
+  "Aucun échec observé. Borne supérieure",
+  "Sin fallos observados. Límite superior",
+  "لم يلاحظ فشل. الحد الأعلى"
+ ],
+ "以手工设定的末帧为中心，加入均匀误差并限制在 0–1。每行单独抽样，同一行各设置复用随机序列。区间仅描述教学抽样误差。": [
+  "Uniform error is added to each illustrative endpoint, then clipped to [0, 1]. Each input reuses its own sequence across settings. Intervals describe sampling uncertainty only.",
+  "Une erreur uniforme est ajoutée à la valeur finale fictive puis le résultat est borné entre 0 et 1. Chaque entrée réutilise sa séquence. Les intervalles ne décrivent que l’incertitude d’échantillonnage.",
+  "Se suma un error uniforme al valor final ilustrativo y se limita el resultado a [0, 1]. Cada entrada reutiliza su secuencia. Los intervalos solo reflejan la incertidumbre del muestreo.",
+  "يضاف خطأ منتظم إلى القيمة النهائية التوضيحية وتحصر النتيجة بين 0 و1. يعاد استخدام تسلسل كل مدخل عبر الإعدادات. الفواصل تخص معاينة العينات فقط."
+ ],
+ "输出响应": [
+  "Output",
+  "Sortie",
+  "Salida",
+  "الخرج"
+ ],
+ "参考": [
+  "Reference",
+  "Réf.",
+  "Ref.",
+  "المرجع"
+ ],
+ "演示": [
+  "Demo",
+  "Démo",
+  "Demo",
+  "مثال"
+ ],
+ "输出随演示帧变化，点击移动游标": [
+  "Output by frame. Click to move.",
+  "Sortie par image. Cliquer pour naviguer.",
+  "Salida por cuadro. Pulsa para navegar.",
+  "الخرج حسب الإطار. انقر للانتقال."
+ ],
+ "暂停": [
+  "Pause",
+  "Pause",
+  "Pausa",
+  "إيقاف"
+ ],
+ "播放": [
+  "Play",
+  "Lecture",
+  "Reproducir",
+  "تشغيل"
+ ],
+ "播放帧": [
+  "Playback frame",
+  "Image affichée",
+  "Cuadro actual",
+  "إطار العرض"
+ ],
+ "帧": [
+  "Frame",
+  "Image",
+  "Cuadro",
+  "إطار"
+ ],
+ "回到起点": [
+  "To start",
+  "Au début",
+  "Al inicio",
+  "إلى البداية"
+ ],
+ "切换输入": [
+  "Toggle input",
+  "Basculer",
+  "Cambiar",
+  "تبديل المدخل"
+ ],
+ "输出 Y": [
+  "Out Y",
+  "Sortie Y",
+  "Salida Y",
+  "خرج Y"
+ ],
+ "逻辑画布": [
+  "Logic diagram",
+  "Schéma logique",
+  "Diagrama lógico",
+  "مخطط المنطق"
+ ],
+ "收起画布": [
+  "Exit focus",
+  "Réduire",
+  "Reducir",
+  "تصغير المخطط"
+ ],
+ "放大画布": [
+  "Expand diagram",
+  "Agrandir",
+  "Ampliar",
+  "توسيع المخطط"
+ ],
+ "周期信号源": [
+  "Oscillator",
+  "Oscillateur",
+  "Oscilador",
+  "مذبذب"
+ ],
+ "逻辑 1": [
+  "Logic 1",
+  "Logique 1",
+  "Lógica 1",
+  "منطق 1"
+ ],
+ "逻辑 0": [
+  "Logic 0",
+  "Logique 0",
+  "Lógica 0",
+  "منطق 0"
+ ],
+ "周期演示": [
+  "Periodic demo",
+  "Démo périodique",
+  "Señal periódica",
+  "عرض دوري"
+ ],
+ "缩小": [
+  "Zoom out",
+  "Dézoomer",
+  "Alejar",
+  "تصغير"
+ ],
+ "还原比例": [
+  "Reset zoom",
+  "Échelle initiale",
+  "Escala inicial",
+  "إعادة المقياس"
+ ],
+ "放大": [
+  "Zoom in",
+  "Zoomer",
+  "Acercar",
+  "تكبير"
+ ],
+ "居中适配": [
+  "Fit",
+  "Centrer",
+  "Centrar",
+  "توسيط"
+ ],
+ "未通过": [
+  "Fail",
+  "Échec",
+  "Falla",
+  "فشل"
+ ],
+ "使用指南": [
+  "Guide",
+  "Guide",
+  "Guía",
+  "الدليل"
+ ],
+ "关闭": [
+  "Close",
+  "Fermer",
+  "Cerrar",
+  "إغلاق"
+ ],
+ "从一行输入开始": [
+  "Pick an input",
+  "Choisir une entrée",
+  "Elige una entrada",
+  "اختر مدخلاً"
+ ],
+ "选择 OR 级联，在下方矩阵中点选 A = 1、B = 0。也可以点击画布上的 A 或 B，直接翻转输入。": [
+  "In OR, select A=1, B=0 or click an input on the diagram to flip it.",
+  "Dans OR, choisir A=1, B=0 ou cliquer sur une entrée pour l’inverser.",
+  "En OR elige A=1, B=0 o pulsa una entrada para invertirla.",
+  "اختر A=1 وB=0 في OR أو انقر على المدخل لتبديله."
+ ],
+ "比较两组读数": [
+  "Compare readings",
+  "Comparer les valeurs",
+  "Compara las lecturas",
+  "قارن القراءات"
+ ],
+ "在“参考模式”和“扰动示例”之间切换。虚线是参考曲线，实线是当前演示值。拖动时间条或点击曲线，观察画布上 Y 的同步变化。": [
+  "Switch modes and move the cursor. Dashed is the reference, solid is the demo. Y follows the cursor.",
+  "Changer de mode et déplacer le curseur. Les tirets indiquent la référence, le trait plein la démo. Y suit le curseur.",
+  "Cambia el modo y mueve el cursor. La referencia es discontinua y la demo continua. Y sigue al cursor.",
+  "بدّل الوضع وحرّك المؤشر. الخط المتقطع للمرجع والمتصل للمثال، وتتغير Y مع المؤشر."
+ ],
+ "核对末帧判定": [
+  "Check the endpoint",
+  "Vérifier la fin",
+  "Verifica el valor final",
+  "تحقق من النهاية"
+ ],
+ "矩阵与详情始终使用第 100 帧。预期 0 时读数需 ≤": [
+  "At frame 100, expected 0 requires ≤",
+  "À l’image 100, pour 0 il faut ≤",
+  "En el cuadro 100, para 0 se exige ≤",
+  "في الإطار 100 يتطلب الصفر ≤"
+ ],
+ "，预期 1 时需 ≥": [
+  ", expected 1 requires ≥",
+  ", pour 1 il faut ≥",
+  ", para 1 se exige ≥",
+  "، ويتطلب الواحد ≥"
+ ],
+ "。周期信号只展示各时刻的读数。": [
+  ". Periodic signals have no verdict.",
+  ". Aucun verdict pour le signal périodique.",
+  ". La señal periódica no se evalúa.",
+  ". لا يحكم على الإشارة الدورية."
+ ],
+ "保留当前读数": [
+  "Keep this view",
+  "Garder cette vue",
+  "Conserva la vista",
+  "احفظ العرض"
+ ],
+ "点击顶部“教学演示数据”查看字段来源。用书签按钮保存场景，或在相同数据版本的工作台粘贴定位码，还原案例、输入、模式和帧号。": [
+  "Check Demo data for sources. Save a bookmark or paste its code in My scenes to restore the view on a matching dataset.",
+  "Consulter les sources sous Données démo. Enregistrer ou coller le code dans Mes scènes avec la même version.",
+  "Consulta Datos demo para ver el origen. Guarda o pega el código en Mis escenas con la misma versión.",
+  "راجع بيانات العرض للمصادر واحفظ المشهد أو الصق رمزه في مشاهدك على نفس الإصدار."
+ ],
+ "本原型使用手工设定的归一化示例读数和插值动画。帧号没有物理时间单位，示例不代表生物实验或模型预测。": [
+  "Handmade teaching data and interpolated frames. No physical time, measurements or biological predictions.",
+  "Exemples pédagogiques et images interpolées. Ni durée physique, ni mesure, ni prédiction biologique.",
+  "Ejemplos didácticos e interpolación. Sin tiempo físico, mediciones ni predicciones biológicas.",
+  "أمثلة تعليمية وإطارات مستوفاة دون زمن فيزيائي أو قياسات أو تنبؤات بيولوجية."
+ ],
+ "信号采样": [
+  "Signal samples",
+  "Échantillons",
+  "Muestras",
+  "عينات الإشارة"
+ ],
+ "输入判定矩阵": [
+  "Input matrix",
+  "Matrice",
+  "Matriz",
+  "مصفوفة المدخلات"
+ ],
+ "点击行定位": [
+  "Click a row",
+  "Choisir une ligne",
+  "Elige una fila",
+  "اختر صفاً"
+ ],
+ "演示帧": [
+  "Frame",
+  "Image",
+  "Cuadro",
+  "الإطار"
+ ],
+ "参考值": [
+  "Reference",
+  "Référence",
+  "Referencia",
+  "مرجع"
+ ],
+ "演示值": [
+  "Demo",
+  "Démo",
+  "Demo",
+  "مثال"
+ ],
+ "差值": [
+  "Delta",
+  "Écart",
+  "Diferencia",
+  "الفرق"
+ ],
+ "输入 A": [
+  "In A",
+  "Entrée A",
+  "Entrada A",
+  "مدخل A"
+ ],
+ "输入 B": [
+  "In B",
+  "Entrée B",
+  "Entrada B",
+  "مدخل B"
+ ],
+ "预期 Y": [
+  "Target Y",
+  "Cible Y",
+  "Meta Y",
+  "هدف Y"
+ ],
+ "末帧输出": [
+  "Endpoint",
+  "Valeur finale",
+  "Valor final",
+  "النهاية"
+ ],
+ "判定": [
+  "Verdict",
+  "Verdict",
+  "Estado",
+  "الحكم"
+ ],
+ "周期曲线按帧读取，不参与逻辑判定。": [
+  "The periodic signal has no logical verdict.",
+  "Le signal périodique n’a pas de verdict.",
+  "La señal periódica no se evalúa.",
+  "لا يصدر حكم منطقي على الإشارة الدورية."
+ ],
+ "末帧输出满足预期": [
+  "Endpoint matches target",
+  "Valeur conforme à",
+  "Valor conforme al objetivo",
+  "النهاية توافق الهدف"
+ ],
+ "的判定条件。": [
+  ".",
+  ".",
+  ".",
+  "."
+ ],
+ "末帧输出与预期相反。": [
+  "Endpoint is opposite to the target.",
+  "Valeur inversée.",
+  "Resultado inverso.",
+  "النهاية معكوسة."
+ ],
+ "末帧输出落入灰区，未达到预期": [
+  "Gray zone. Missed target",
+  "Zone grise. Cible manquée",
+  "Zona gris. No se alcanza",
+  "منطقة رمادية. لم يتحقق الهدف"
+ ],
+ "缺少有效读数。": [
+  "No valid value.",
+  "Valeur indisponible.",
+  "Valor no disponible.",
+  "لا قيمة صالحة."
+ ],
+ "判定详情": [
+  "Verdict details",
+  "Détail",
+  "Detalle",
+  "التفاصيل"
+ ],
+ "当前读数": [
+  "Current reading",
+  "Valeur actuelle",
+  "Valor actual",
+  "القراءة الحالية"
+ ],
+ "第": [
+  "No.",
+  "Nº",
+  "N.º",
+  "رقم"
+ ],
+ "当前输入": [
+  "Input",
+  "Entrée",
+  "Entrada",
+  "المدخل"
+ ],
+ "通过条件": [
+  "Pass rule",
+  "Critère",
+  "Condición",
+  "الشرط"
+ ],
+ "选择案例": [
+  "Pick a case",
+  "Choisir un cas",
+  "Elegir caso",
+  "اختر مثالاً"
+ ],
+ "生物计算工作台": [
+  "Biocomputing lab",
+  "Calcul biologique",
+  "Biocomputación",
+  "الحوسبة الحيوية"
+ ],
+ "查看读数来源与版本": [
+  "Data sources and versions",
+  "Sources et versions",
+  "Fuentes y versiones",
+  "المصادر والإصدارات"
+ ],
+ "教学演示数据": [
+  "Demo data",
+  "Données démo",
+  "Datos demo",
+  "بيانات تعليمية"
+ ],
+ "我的场景": [
+  "My scenes",
+  "Mes scènes",
+  "Mis escenas",
+  "مشاهدي"
+ ],
+ "退出全屏": [
+  "Exit full screen",
+  "Quitter le plein écran",
+  "Salir de pantalla completa",
+  "مغادرة ملء الشاشة"
+ ],
+ "全屏": [
+  "Full screen",
+  "Plein écran",
+  "Pantalla completa",
+  "ملء الشاشة"
+ ],
+ "案例库": [
+  "Cases",
+  "Exemples",
+  "Ejemplos",
+  "الأمثلة"
+ ],
+ "展开侧栏": [
+  "Show sidebar",
+  "Afficher le volet",
+  "Mostrar barra",
+  "إظهار الشريط"
+ ],
+ "收起侧栏": [
+  "Hide sidebar",
+  "Masquer le volet",
+  "Ocultar barra",
+  "إخفاء الشريط"
+ ],
+ "关闭侧栏": [
+  "Close sidebar",
+  "Fermer le volet",
+  "Cerrar barra",
+  "إغلاق الشريط"
+ ],
+ "组合逻辑": [
+  "Combinational",
+  "Combinatoire",
+  "Combinacional",
+  "توافقي"
+ ],
+ "时序演示": [
+  "Time series",
+  "Série temporelle",
+  "Serie temporal",
+  "سلسلة زمنية"
+ ],
+ "操作提示": [
+  "Tip",
+  "Conseil",
+  "Consejo",
+  "تلميح"
+ ],
+ "选择采样帧，查看参考与演示曲线的读数差异。": [
+  "Select a frame to compare readings.",
+  "Choisir une image pour comparer les valeurs.",
+  "Elige un cuadro para comparar lecturas.",
+  "اختر إطاراً لمقارنة القراءات."
+ ],
+ "点击画布上的输入节点，或选择矩阵中的一行，查看对应结果。": [
+  "Select an input node or a row to view its results.",
+  "Cliquer sur une entrée ou une ligne pour voir ses résultats.",
+  "Elige una entrada o fila para ver sus resultados.",
+  "اختر مدخلاً أو صفاً لعرض النتيجة."
+ ],
+ "参考模式": [
+  "Reference",
+  "Référence",
+  "Referencia",
+  "المرجع"
+ ],
+ "扰动示例": [
+  "Perturbed",
+  "Perturbé",
+  "Perturbado",
+  "مضطرب"
+ ],
+ "恢复默认场景": [
+  "Reset scene",
+  "Réinitialiser",
+  "Restablecer",
+  "إعادة المشهد"
+ ],
+ "重置": [
+  "Reset",
+  "Initialiser",
+  "Reiniciar",
+  "إعادة"
+ ],
+ "返回画布": [
+  "Diagram",
+  "Schéma",
+  "Diagrama",
+  "المخطط"
+ ],
+ "统计分析": [
+  "Analysis",
+  "Analyse",
+  "Análisis",
+  "تحليل"
+ ],
+ "暂停演示": [
+  "Pause",
+  "Pause",
+  "Pausar",
+  "إيقاف"
+ ],
+ "播放演示": [
+  "Play demo",
+  "Lecture",
+  "Reproducir",
+  "تشغيل"
+ ],
+ "已复制": [
+  "Copied",
+  "Copié",
+  "Copiado",
+  "تم النسخ"
+ ],
+ "请手动复制": [
+  "Copy manually",
+  "Copier à la main",
+  "Copia manual",
+  "انسخ يدوياً"
+ ],
+ "逻辑定义": [
+  "Logic",
+  "Logique",
+  "Lógica",
+  "منطق"
+ ],
+ "人工设定": [
+  "Manual",
+  "Manuel",
+  "Manual",
+  "يدوي"
+ ],
+ "教学约定": [
+  "Convention",
+  "Convention",
+  "Convención",
+  "افتراض"
+ ],
+ "帧读数": [
+  "reading",
+  "valeur",
+  "lectura",
+  "قراءة"
+ ],
+ "演示曲线": [
+  "Demo curve",
+  "Courbe",
+  "Curva",
+  "منحنى"
+ ],
+ "当前记录": [
+  "Record",
+  "Fiche",
+  "Registro",
+  "سجل"
+ ],
+ "周期信号": [
+  "Periodic",
+  "Périodique",
+  "Periódica",
+  "إشارة دورية"
+ ],
+ "字段": [
+  "Field",
+  "Champ",
+  "Campo",
+  "الحقل"
+ ],
+ "读数": [
+  "Value",
+  "Valeur",
+  "Valor",
+  "القيمة"
+ ],
+ "依据": [
+  "Basis",
+  "Base",
+  "Base",
+  "الأساس"
+ ],
+ "字段位置": [
+  "Field path",
+  "Chemin",
+  "Ruta",
+  "المسار"
+ ],
+ "矩阵按第 100 帧判定。当前帧由关键帧插值得到，拖动游标只改变当前读数。": [
+  "The matrix uses frame 100. The cursor changes the interpolated reading only.",
+  "La matrice utilise l’image 100. Le curseur ne change que la lecture interpolée.",
+  "La matriz usa el cuadro 100. El cursor solo cambia la lectura interpolada.",
+  "تستخدم المصفوفة الإطار 100. يغير المؤشر القراءة المستوفاة فقط."
+ ],
+ "周期信号由预设正弦曲线绘制，不参与逻辑判定。": [
+  "Illustrative sine wave without logical scoring.",
+  "Sinusoïde sans verdict logique.",
+  "Sinusoide sin evaluación lógica.",
+  "موجة جيبية دون حكم منطقي."
+ ],
+ "数值无量纲，帧号不代表物理时间。所有示例均为教学数据，未引用文献数值。": [
+  "Unitless demo data. Frames have no physical duration. No readings come from papers.",
+  "Données fictives sans unité ni durée physique. Aucune valeur issue des articles.",
+  "Datos ilustrativos sin unidades ni duración física. No proceden de artículos.",
+  "بيانات تعليمية بلا وحدة أو زمن فيزيائي، لم تؤخذ من الأوراق البحثية."
+ ],
+ "版本记录": [
+  "Versions",
+  "Versions",
+  "Versiones",
+  "الإصدارات"
+ ],
+ "数据版本": [
+  "Dataset",
+  "Données",
+  "Datos",
+  "البيانات"
+ ],
+ "来源与载入": [
+  "Source",
+  "Source",
+  "Origen",
+  "المصدر"
+ ],
+ "教学示例 · 离线内置": [
+  "Example · offline",
+  "Exemple hors ligne",
+  "Ejemplo local",
+  "مثال محلي"
+ ],
+ "记录键": [
+  "Record key",
+  "Clé",
+  "Clave",
+  "المفتاح"
+ ],
+ "软件版本": [
+  "Software",
+  "Logiciel",
+  "Software",
+  "البرنامج"
+ ],
+ "查看来源文件与 SHA-256": [
+  "Source files and SHA-256",
+  "Fichiers et SHA-256",
+  "Archivos y SHA-256",
+  "الملفات و SHA-256"
+ ],
+ "目录": [
+  "Folder",
+  "Dossier",
+  "Carpeta",
+  "المجلد"
+ ],
+ "。本地构建按 versions.json 逐文件核验。文献记录只用于背景页。": [
+  ". Build verifies files against versions.json. Citations are for context only.",
+  ". Vérification via versions.json. Références pour le contexte.",
+  ". Verificación con versions.json. Referencias solo para contexto.",
+  ". يجري التحقق عبر versions.json. المراجع للسياق فقط."
+ ],
+ "整组摘要": [
+  "Combined hash",
+  "Empreinte globale",
+  "Huella conjunta",
+  "البصمة الكاملة"
+ ],
+ "定位码可在「我的场景」中恢复当前视图": [
+  "Restore this code in My scenes",
+  "Coller dans Mes scènes",
+  "Restaura en Mis escenas",
+  "استرجع الرمز في مشاهدي"
+ ],
+ "复制定位码": [
+  "Copy code",
+  "Copier le code",
+  "Copiar código",
+  "انسخ الرمز"
+ ],
+ "名称已更新": [
+  "Name updated",
+  "Nom modifié",
+  "Nombre actualizado",
+  "تم تعديل الاسم"
+ ],
+ "场景已保存在此浏览器": [
+  "Saved locally",
+  "Enregistré ici",
+  "Guardado localmente",
+  "تم الحفظ محلياً"
+ ],
+ "编辑当前场景名称": [
+  "Rename current scene",
+  "Renommer la scène",
+  "Renombrar escena",
+  "تسمية المشهد"
+ ],
+ "将当前视图存为场景": [
+  "Save this view",
+  "Enregistrer la vue",
+  "Guardar vista",
+  "حفظ العرض"
+ ],
+ "更新": [
+  "Update",
+  "Modifier",
+  "Actualizar",
+  "تحديث"
+ ],
+ "保存": [
+  "Save",
+  "Sauver",
+  "Guardar",
+  "حفظ"
+ ],
+ "仅在当前浏览器本地保存。移动文件或清除站点数据前请复制定位码。": [
+  "Local only. Copy the code before moving files or clearing browser data.",
+  "Stockage local. Copier le code avant de déplacer le fichier ou d’effacer les données.",
+  "Solo local. Copia el código antes de mover el archivo o borrar datos.",
+  "حفظ محلي فقط. انسخ الرمز قبل نقل الملف أو مسح البيانات."
+ ],
+ "场景定位码": [
+  "Scene code",
+  "Code de scène",
+  "Código de escena",
+  "رمز المشهد"
+ ],
+ "粘贴定位码，恢复指定版本的场景": [
+  "Paste a matching code",
+  "Coller un code compatible",
+  "Pega un código compatible",
+  "الصق رمزاً متوافقاً"
+ ],
+ "恢复": [
+  "Restore",
+  "Rétablir",
+  "Recuperar",
+  "استرجاع"
+ ],
+ "已保存 ·": [
+  "Saved ·",
+  "Enregistrés ·",
+  "Guardadas ·",
+  "المحفوظة ·"
+ ],
+ "搜索场景": [
+  "Find scene",
+  "Rechercher",
+  "Buscar",
+  "بحث"
+ ],
+ "搜索名称、输入或案例": [
+  "Name, input or case",
+  "Nom, entrée ou cas",
+  "Nombre, entrada o caso",
+  "الاسم أو المدخل أو المثال"
+ ],
+ "没有匹配的场景": [
+  "No matching scene",
+  "Aucun résultat",
+  "Sin resultados",
+  "لا نتائج"
+ ],
+ "保存后，可从这里返回同一案例、输入和帧。": [
+  "Saved scenes will appear here.",
+  "Les scènes apparaîtront ici.",
+  "Las escenas aparecerán aquí.",
+  "ستظهر المشاهد المحفوظة هنا."
+ ],
+ "复制原定位码": [
+  "Copy original",
+  "Copier l’original",
+  "Copiar original",
+  "انسخ الأصل"
+ ],
+ "取消": [
+  "Cancel",
+  "Annuler",
+  "Cancelar",
+  "إلغاء"
+ ],
+ "已移除此场景": [
+  "Scene removed",
+  "Scène supprimée",
+  "Escena eliminada",
+  "حذف المشهد"
+ ],
+ "确认删除": [
+  "Delete",
+  "Supprimer",
+  "Eliminar",
+  "حذف"
+ ],
+ "删除场景": [
+  "Delete scene",
+  "Supprimer",
+  "Eliminar",
+  "حذف"
+ ],
+ "公开文献中的汇总结果": [
+  "Published results",
+  "Résultats publiés",
+  "Resultados publicados",
+  "نتائج منشورة"
+ ],
+ "以下数字属于原论文，未用于生成案例曲线或判定阈值。可点击出处核对。": [
+  "These numbers are from the original paper. They do not determine the demo or thresholds.",
+  "Ces chiffres proviennent de l’article. Ils ne déterminent ni les exemples ni les seuils.",
+  "Cifras del artículo original. No determinan ejemplos ni umbrales.",
+  "الأرقام من البحث الأصلي ولم تستخدم في إعداد الأمثلة أو الحدود."
+ ],
+ "两项统计的计数单位分别是电路和输出状态。一个电路可以对应多个输出状态，不能把后一项当成前一项的通过比例。": [
+  "The denominators differ. One circuit can have many output states. The second value is not a circuit success rate.",
+  "Les unités diffèrent. Un circuit peut avoir plusieurs états de sortie. Le second taux concerne les états.",
+  "Las unidades difieren. Un circuito puede tener varios estados de salida. El segundo dato se refiere a estados.",
+  "قد تضم الدارة عدة حالات خرج. النسبة الثانية تخص الحالات ولا تقيس نجاح الدارات."
+ ],
+ "核对日期": [
+  "Checked",
+  "Vérifié",
+  "Verificado",
+  "تم التحقق"
+ ],
+ "案例与来源": [
+  "Cases and sources",
+  "Cas et sources",
+  "Casos y fuentes",
+  "الأمثلة والمصادر"
+ ],
+ "读数来源": [
+  "Provenance",
+  "Origine",
+  "Origen",
+  "الأصل"
+ ],
+ "文献背景": [
+  "Literature",
+  "Références",
+  "Bibliografía",
+  "المراجع"
+ ],
+ "输入、模式或帧号无效。": [
+  "Invalid input, mode or frame.",
+  "Entrée, mode ou image invalide.",
+  "Entrada, modo o cuadro no válido.",
+  "مدخل أو وضع أو إطار غير صالح."
+ ],
+ "周期信号不支持判定。": [
+  "Periodic signals cannot be scored.",
+  "Pas de verdict périodique.",
+  "Sin evaluación periódica.",
+  "لا حكم للإشارة الدورية."
+ ],
+ "定位码格式无效。": [
+  "Invalid code.",
+  "Code invalide.",
+  "Código no válido.",
+  "رمز غير صالح."
+ ],
+ "定位码不完整，请复制整段内容。": [
+  "Incomplete code. Copy the entire string.",
+  "Code incomplet. Copier tout le texte.",
+  "Código incompleto. Copia todo el texto.",
+  "الرمز ناقص. انسخه كاملاً."
+ ],
+ "当前工作台缺少匹配的数据版本，请使用原版离线文件。": [
+  "Dataset unavailable. Use the matching offline file.",
+  "Version absente. Utiliser le fichier original.",
+  "Versión ausente. Usa el archivo original.",
+  "الإصدار مفقود. استخدم الملف الأصلي."
+ ],
+ "当前版本没有此案例。": [
+  "Case unavailable.",
+  "Cas absent.",
+  "Caso no disponible.",
+  "المثال غير متاح."
+ ],
+ "统计配置无效。": [
+  "Invalid settings.",
+  "Paramètres invalides.",
+  "Configuración no válida.",
+  "إعدادات غير صالحة."
+ ],
+ "本地存储不可用或记录已损坏。原记录未改动，请复制定位码保留场景。": [
+  "Storage unavailable or damaged. Records unchanged. Copy the code.",
+  "Stockage indisponible ou corrompu. Données intactes. Copier le code.",
+  "Almacenamiento no disponible o dañado. Sin cambios. Copia el código.",
+  "التخزين غير متاح أو تالف. لم تتغير السجلات. انسخ الرمز."
+ ],
+ "名称需为 1 至 48 个字符。": [
+  "Use 1–48 characters.",
+  "Utiliser 1 à 48 caractères.",
+  "Usa de 1 a 48 caracteres.",
+  "استخدم 1 إلى 48 حرفاً."
+ ],
+ "浏览器未能保存更改，请检查存储空间或复制定位码。": [
+  "Could not save. Check space or copy the code.",
+  "Échec de sauvegarde. Vérifier l’espace ou copier le code.",
+  "No se pudo guardar. Comprueba el espacio o copia el código.",
+  "تعذر الحفظ. تحقق من المساحة أو انسخ الرمز."
+ ],
+ "各输入的失败率（%）": [
+  "Failure by input (%)",
+  "Échec par entrée (%)",
+  "Fallos por entrada (%)",
+  "الفشل حسب المدخل (%)"
+ ],
+ "末帧读数分布": [
+  "Endpoint distribution",
+  "Distribution finale",
+  "Distribución final",
+  "توزيع القيم النهائية"
+ ],
+ "失败率热图": [
+  "Failure map",
+  "Carte des échecs",
+  "Mapa de fallos",
+  "خريطة الفشل"
+ ],
+ "默认配色": [
+  "Default colors",
+  "Couleurs initiales",
+  "Colores iniciales",
+  "ألوان عادية"
+ ],
+ "高对比度": [
+  "High contrast",
+  "Contraste élevé",
+  "Alto contraste",
+  "تباين عال"
+ ],
+ "横轴为误差半宽，数值为失败率（%）。点击格点查看该组样本。": [
+  "Columns show error radius. Select a cell to inspect its failure rate (%) and samples.",
+  "Colonnes par demi-largeur. Choisir une case pour voir les échecs (%) et les valeurs.",
+  "Columnas por semiancho. Elige una celda para ver fallos (%) y muestras.",
+  "الأعمدة حسب هامش الخطأ. اختر خلية لعرض الفشل (%) والعينات."
+ ],
+ "读数分布": [
+  "Distribution",
+  "Distribution",
+  "Distribución",
+  "التوزيع"
+ ],
+ "横轴为读数，纵轴为次数。虚线为判定阈值。": [
+  "Reading vs count. Dashed lines show thresholds.",
+  "Valeur et effectif. Seuils en pointillés.",
+  "Lectura y frecuencia. Umbrales en líneas discontinuas.",
+  "القيمة والتكرار. الخطوط المتقطعة للحدود."
+ ],
+ "导出格式": [
+  "Export format",
+  "Format",
+  "Formato",
+  "الصيغة"
+ ],
+ "CSV · 全部样本": [
+  "CSV · All samples",
+  "CSV · Échantillons",
+  "CSV · Muestras",
+  "CSV · العينات"
+ ],
+ "JSON · 场景与结果": [
+  "JSON · Scene & results",
+  "JSON · Scène et résultats",
+  "JSON · Escena y resultados",
+  "JSON · المشهد والنتائج"
+ ],
+ "导出": [
+  "Export",
+  "Exporter",
+  "Exportar",
+  "تصدير"
+ ],
+ "导出失败": [
+  "Export failed",
+  "Échec de l’export",
+  "Error de exportación",
+  "تعذر التصدير"
+ ],
+ "OR 级联": [
+  "OR cascade",
+  "Cascade OR",
+  "Cascada OR",
+  "تسلسل OR"
+ ],
+ "NOR 单门": [
+  "NOR gate",
+  "Porte NOR",
+  "Puerta NOR",
+  "بوابة NOR"
+ ],
+ "XOR 组合": [
+  "XOR logic",
+  "Logique XOR",
+  "Lógica XOR",
+  "منطق XOR"
+ ],
+ "二级或逻辑": [
+  "Two stages",
+  "Deux étages",
+  "Dos etapas",
+  "مرحلتان"
+ ],
+ "单级或非逻辑": [
+  "Single gate",
+  "Une porte",
+  "Una puerta",
+  "بوابة واحدة"
+ ],
+ "异或逻辑": [
+  "Exclusive OR",
+  "OU exclusif",
+  "O exclusiva",
+  "أو حصري"
+ ],
+ "振荡演示": [
+  "Oscillation",
+  "Oscillation",
+  "Oscilación",
+  "تذبذب"
+ ],
+ "符合预期的电路": [
+  "Correct circuits",
+  "Circuits corrects",
+  "Circuitos correctos",
+  "دارات صحيحة"
+ ],
+ "符合预期的输出状态": [
+  "Correct output states",
+  "États de sortie corrects",
+  "Estados de salida correctos",
+  "حالات خرج صحيحة"
+ ],
+ "NIST · Abstract 第 2 段": [
+  "NIST · Abstract §2",
+  "NIST · Résumé §2",
+  "NIST · Resumen §2",
+  "NIST · الملخص §2"
+ ],
+ "场景配置": [
+  "Scene settings",
+  "Paramètres de scène",
+  "Ajustes de escena",
+  "إعدادات المشهد"
+ ],
+ "复制当前场景链接": [
+  "Copy scene link",
+  "Copier le lien de la scène",
+  "Copiar enlace de la escena",
+  "نسخ رابط المشهد"
+ ],
+ "链接已复制": [
+  "Link copied",
+  "Lien copié",
+  "Enlace copiado",
+  "تم نسخ الرابط"
+ ],
+ "请手动复制链接": [
+  "Copy the link manually",
+  "Copiez le lien manuellement",
+  "Copia el enlace manualmente",
+  "انسخ الرابط يدويًا"
+ ],
+ "本机链接已复制，仅适用于相同文件路径。": [
+  "Local link copied. Requires the same file path.",
+  "Lien local copié. Le chemin doit être identique.",
+  "Enlace local copiado. Requiere la misma ruta.",
+  "تم نسخ الرابط المحلي. يتطلب مسار الملف نفسه."
+ ],
+ "版本或数据摘要不匹配": [
+  "Version or data checksum mismatch",
+  "Version ou empreinte incompatible",
+  "Versión o huella incompatible",
+  "الإصدار أو بصمة البيانات غير متطابقين"
+ ],
+ "场景无效，未载入。": [
+  "Invalid scene. Nothing loaded.",
+  "Scène invalide. Aucun chargement.",
+  "Escena no válida. No se ha cargado.",
+  "المشهد غير صالح ولم يتم تحميله."
+ ],
+ "导入配置": [
+  "Import settings",
+  "Importer",
+  "Importar",
+  "استيراد"
+ ],
+ "分析面板": [
+  "Analysis panel",
+  "Panneau des résultats",
+  "Panel de análisis",
+  "لوحة التحليل"
+ ],
+ "循环播放": [
+  "Repeat",
+  "En boucle",
+  "Repetir",
+  "تكرار"
+ ],
+ "末帧样本": [
+  "Final samples",
+  "Échantillon final",
+  "Muestra final",
+  "العينات النهائية"
+ ],
+ "请先切换为三个输入。": [
+  "Select three inputs first.",
+  "Sélectionnez trois entrées.",
+  "Elige tres entradas primero.",
+  "اختر ثلاثة مداخل أولًا."
+ ],
+ "表达式有误，请检查变量、运算符和括号。": [
+  "Check variables, operators and parentheses.",
+  "Vérifiez les variables, opérateurs et parenthèses.",
+  "Comprueba variables, operadores y paréntesis.",
+  "تحقق من المتغيرات والعمليات والأقواس."
+ ],
+ "已拦截环路。组合逻辑不允许反馈连线。": [
+  "Cycle blocked. Feedback is invalid in combinational logic.",
+  "Cycle bloqué. La logique combinatoire exclut les boucles.",
+  "Ciclo bloqueado. La lógica combinacional no acepta realimentación.",
+  "مُنع إنشاء حلقة. لا يسمح المنطق التوافقي بالتغذية الراجعة."
+ ],
+ "最多 30 个节点，包含输入和输出。": [
+  "30 nodes maximum, including inputs and output.",
+  "30 nœuds maximum, entrées et sortie comprises.",
+  "Máximo de 30 nodos con entradas y salida.",
+  "الحد 30 عقدة بما فيها المداخل والمخرج."
+ ],
+ "输入和输出节点不可删除。": [
+  "Inputs and output are fixed.",
+  "Entrées et sortie fixes.",
+  "Entradas y salida fijas.",
+  "لا يمكن حذف المداخل والمخرج."
+ ],
+ "先选择右侧输出端，再选择左侧输入端。": [
+  "Select a right output port, then a left input port.",
+  "Choisissez une sortie à droite puis une entrée à gauche.",
+  "Elige una salida a la derecha y una entrada a la izquierda.",
+  "اختر مخرجًا على اليمين ثم مدخلًا على اليسار."
+ ],
+ "无法载入此逻辑图，请检查格式、节点和连线。": [
+  "Cannot load graph. Check format, nodes and edges.",
+  "Graphe invalide. Vérifiez le format, les nœuds et les liens.",
+  "Grafo no válido. Revisa el formato, nodos y conexiones.",
+  "تعذر تحميل الرسم. تحقق من التنسيق والعقد والوصلات."
+ ],
+ "输入端": [
+  "Input port",
+  "Entrée",
+  "Entrada",
+  "منفذ دخول"
+ ],
+ "输出端": [
+  "Output port",
+  "Sortie",
+  "Salida",
+  "منفذ خروج"
+ ],
+ "输出未接通": [
+  "Incomplete",
+  "Incomplet",
+  "Incompleto",
+  "توصيل ناقص"
+ ],
+ "逻辑等价": [
+  "Equivalent",
+  "Équivalent",
+  "Equivalente",
+  "متكافئ"
+ ],
+ "逻辑不等价": [
+  "Not equivalent",
+  "Non équivalent",
+  "No equivalente",
+  "غير متكافئ"
+ ],
+ "返回工作台": [
+  "Workbench",
+  "Atelier",
+  "Panel",
+  "مساحة العمل"
+ ],
+ "逻辑综合器": [
+  "Logic synthesis",
+  "Synthèse logique",
+  "Síntesis lógica",
+  "تركيب المنطق"
+ ],
+ "导入逻辑图": [
+  "Load graph",
+  "Charger le graphe",
+  "Cargar grafo",
+  "تحميل الرسم"
+ ],
+ "导出逻辑图": [
+  "Save graph",
+  "Enregistrer le graphe",
+  "Guardar grafo",
+  "حفظ الرسم"
+ ],
+ "布尔表达式": [
+  "Boolean expression",
+  "Expression booléenne",
+  "Expresión booleana",
+  "تعبير منطقي"
+ ],
+ "按表达式综合": [
+  "Build from formula",
+  "Utiliser la formule",
+  "Usar fórmula",
+  "بناء من الصيغة"
+ ],
+ "表达式与目标列不同。": [
+  "Formula differs from the target.",
+  "La formule diffère de la cible.",
+  "La fórmula difiere del objetivo.",
+  "الصيغة تختلف عن الهدف."
+ ],
+ "切回双输入时固定 C = 0。": [
+  "Returning to two inputs fixes C at 0.",
+  "Le retour à deux entrées fixe C à 0.",
+  "Al volver a dos entradas, C vale 0.",
+  "عند العودة إلى مدخلين تكون C صفرًا."
+ ],
+ "编辑节点": [
+  "Edit node",
+  "Modifier le nœud",
+  "Editar nodo",
+  "تحرير العقدة"
+ ],
+ "删除节点": [
+  "Delete node",
+  "Supprimer le nœud",
+  "Eliminar nodo",
+  "حذف العقدة"
+ ],
+ "此处只计算布尔值。切换页面前可导出 JSON 保存图和坐标。": [
+  "Boolean values only. Export JSON to keep your graph and layout.",
+  "Valeurs booléennes. Exportez le graphe et sa disposition en JSON.",
+  "Solo valores booleanos. Exporta el grafo y la disposición en JSON.",
+  "قيم منطقية فقط. صدّر الرسم والإحداثيات بصيغة JSON لحفظها."
+ ],
+ "撤销": [
+  "Undo",
+  "Annuler",
+  "Deshacer",
+  "تراجع"
+ ],
+ "重做": [
+  "Redo",
+  "Rétablir",
+  "Rehacer",
+  "إعادة"
+ ],
+ "自动布局": [
+  "Auto layout",
+  "Organiser",
+  "Organizar",
+  "ترتيب تلقائي"
+ ],
+ "选择目标输入端，Esc 取消。": [
+  "Select an input port. Esc cancels.",
+  "Choisissez une entrée. Échap pour annuler.",
+  "Elige una entrada. Esc para cancelar.",
+  "اختر مدخلًا. Esc للإلغاء."
+ ],
+ "门数": [
+  "Gates",
+  "Portes",
+  "Puertas",
+  "البوابات"
+ ],
+ "输出路径门数": [
+  "Used gates",
+  "Utilisées",
+  "En uso",
+  "المستخدمة"
+ ],
+ "深度": [
+  "Depth",
+  "Profondeur",
+  "Profundidad",
+  "العمق"
+ ],
+ "未接入输出": [
+  "Unused",
+  "Inutilisées",
+  "Sin usar",
+  "غير مستخدمة"
+ ],
+ "真值表": [
+  "Truth table",
+  "Table de vérité",
+  "Tabla de verdad",
+  "جدول الحقيقة"
+ ],
+ "目标": [
+  "Target",
+  "Cible",
+  "Objetivo",
+  "الهدف"
+ ],
+ "实际": [
+  "Actual",
+  "Réel",
+  "Real",
+  "الفعلي"
+ ],
+ "点击目标位可修改真值表，实际列由当前连线计算。": [
+  "Click a target bit to edit the table. Actual values follow the wiring.",
+  "Cliquez sur une cible pour la modifier. Le résultat dépend des connexions.",
+  "Pulsa un objetivo para editarlo. El resultado depende del cableado.",
+  "غيّر بت الهدف بالنقر عليه. القيم الفعلية تعتمد على الوصلات."
+ ],
+ "按真值表综合": [
+  "Build from table",
+  "Utiliser la table",
+  "Usar tabla",
+  "بناء من الجدول"
+ ],
+ "图片过大，请自动布局或导出 SVG。": [
+  "Image too large. Auto-layout or export SVG.",
+  "Image trop grande. Réorganisez ou exportez en SVG.",
+  "Imagen demasiado grande. Organiza el grafo o exporta SVG.",
+  "الصورة كبيرة جدًا. استخدم الترتيب التلقائي أو صدّر SVG."
+ ],
+ "链接无效或版本不匹配，已打开默认逻辑图。": [
+  "Invalid link or incompatible version. Default graph opened.",
+  "Lien invalide ou version incompatible. Graphe par défaut ouvert.",
+  "Enlace inválido o versión incompatible. Se abrió el grafo inicial.",
+  "الرابط غير صالح أو الإصدار غير متوافق. تم فتح الرسم الافتراضي."
+ ],
+ "名称为空或已存在。": [
+  "Missing or duplicate name.",
+  "Nom vide ou déjà utilisé.",
+  "Nombre vacío o ya usado.",
+  "الاسم فارغ أو مكرر."
+ ],
+ "无法保存，请导出 JSON。": [
+  "Cannot save. Export JSON.",
+  "Enregistrement impossible. Exportez en JSON.",
+  "No se puede guardar. Exporta JSON.",
+  "تعذر الحفظ. صدّر JSON."
+ ],
+ "多数表决": [
+  "Majority",
+  "Majorité",
+  "Mayoría",
+  "الأغلبية"
+ ],
+ "本地链接需要相同文件路径，跨设备请导出 JSON。": [
+  "Local links need the same file path. Export JSON for another device.",
+  "Le chemin local doit être identique. Exportez le JSON pour un autre appareil.",
+  "Los enlaces locales requieren la misma ruta. Exporta JSON para otro dispositivo.",
+  "يتطلب الرابط المحلي نفس المسار. صدّر JSON لجهاز آخر."
+ ],
+ "链接包含当前逻辑图、表达式和输入行。": [
+  "The link includes the graph, expression and input row.",
+  "Le lien inclut le graphe, la formule et la ligne.",
+  "El enlace contiene el grafo, la expresión y la fila.",
+  "يتضمن الرابط الرسم والصيغة وصف الإدخال."
+ ],
+ "仅保存在本机浏览器中。": [
+  "Stored in this browser only.",
+  "Enregistré dans ce navigateur uniquement.",
+  "Guardado solo en este navegador.",
+  "محفوظ في هذا المتصفح فقط."
+ ],
+ "节点状态": [
+  "Node values",
+  "Valeurs",
+  "Valores",
+  "قيم العقد"
+ ],
+ "逻辑信号": [
+  "Logic signals",
+  "Signaux logiques",
+  "Señales lógicas",
+  "الإشارات المنطقية"
+ ],
+ "按输入组合查看逻辑值": [
+  "Logic values by input combination",
+  "Valeurs par combinaison d’entrées",
+  "Valores por combinación de entradas",
+  "القيم حسب مجموعة المدخلات"
+ ],
+ "点击端口接线，Delete 删除门，Ctrl+Z 撤销。": [
+  "Click ports to wire. Delete removes a gate. Ctrl+Z undoes edits.",
+  "Reliez les ports par clic. Suppr efface une porte, Ctrl+Z annule.",
+  "Pulsa los puertos para conectar. Supr elimina una puerta. Ctrl+Z deshace.",
+  "انقر على المنافذ للتوصيل. Delete للحذف و Ctrl+Z للتراجع."
+ ],
+ "上一行": [
+  "Previous row",
+  "Ligne précédente",
+  "Fila anterior",
+  "الصف السابق"
+ ],
+ "下一行": [
+  "Next row",
+  "Ligne suivante",
+  "Fila siguiente",
+  "الصف التالي"
+ ],
+ "场景名称": [
+  "Scene name",
+  "Nom de la scène",
+  "Nombre de escena",
+  "اسم المشهد"
+ ],
+ "定位差异": [
+  "Find mismatch",
+  "Voir l’écart",
+  "Ver diferencia",
+  "عرض الاختلاف"
+ ],
+ "搜索节点或门类型": [
+  "Search nodes or gates",
+  "Rechercher un nœud",
+  "Buscar nodos",
+  "بحث في العقد"
+ ],
+ "电路节点": [
+  "Circuit nodes",
+  "Nœuds",
+  "Nodos",
+  "عقد الدائرة"
+ ],
+ "未找到节点": [
+  "No matching nodes",
+  "Aucun résultat",
+  "Sin resultados",
+  "لا توجد نتائج"
+ ],
+ "输入状态": [
+  "Input states",
+  "États des entrées",
+  "Estados de entrada",
+  "حالات الإدخال"
+ ],
+ "遍历输入": [
+  "Run inputs",
+  "Parcourir",
+  "Recorrer",
+  "استعراض"
+ ],
+ "播放速度": [
+  "Playback speed",
+  "Vitesse",
+  "Velocidad",
+  "السرعة"
+ ],
+ "输入翻转影响": [
+  "Input sensitivity",
+  "Sensibilité",
+  "Sensibilidad",
+  "حساسية المدخلات"
+ ],
+ "≠ 表示输出改变": [
+  "≠ Output changes",
+  "≠ Sortie modifiée",
+  "≠ Cambio de salida",
+  "≠ تغير الناتج"
+ ],
+ "节点逻辑值": [
+  "Logic states",
+  "États logiques",
+  "Estados lógicos",
+  "قيم المنطق"
+ ],
+ "白边标出当前输入": [
+  "White rim = selected input",
+  "Bord blanc = sélection",
+  "Borde blanco = selección",
+  "حد أبيض للمدخل المحدد"
+ ],
+ "逻辑元件": [
+  "Logic components",
+  "Composants logiques",
+  "Componentes lógicos",
+  "المكونات المنطقية"
+ ],
+ "综合器": [
+  "Synthesis",
+  "Synthèse",
+  "Síntesis",
+  "تركيب"
+ ],
+ "节点库": [
+  "Nodes",
+  "Nœuds",
+  "Nodos",
+  "العقد"
+ ],
+ "接线": [
+  "Wiring",
+  "Liens",
+  "Conexión",
+  "توصيل"
+ ]
+}

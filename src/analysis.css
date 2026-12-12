@@ -1,0 +1,78 @@
+.analysis{display:flex;flex-direction:column;gap:14px;padding-bottom:15px}
+.statsPane{display:grid;grid-template-columns:minmax(540px,1.96fr) minmax(270px,1fr);gap:16px}
+.settings,.settings label,.method,.countgrid span,.split-bar{display:flex;align-items:center}
+.settings{padding:14px 18px;gap:24px;flex-direction:row;flex-wrap:wrap;overflow:visible}
+.settings label{font-size:13px;gap:10px;color:#526479}
+.settings select,.settings input[type=text]{font:14px var(--mono);color:#243d53;padding:7px 8px;background:#fafcff;border:1px solid #d4dee7;border-radius:6px}
+.settings input[type=text]{width:108px}
+.settings input[aria-invalid=true]{border-color:#bf552b}
+.settings select{min-width:78px}
+.widthControl{flex:1;min-width:180px}
+.widthControl b{font:600 14px var(--mono);color:var(--teal)}
+.break-body{padding:14px 19px;display:flex;flex:1;flex-direction:column;justify-content:center;line-height:1.6}
+.break-body strong{font:600 28px var(--mono);color:var(--teal);margin-right:10px}
+.split-bar{height:9px;overflow:hidden;border-radius:4px;margin:16px 0}
+.split-bar i{height:100%}
+.PASS{background:#0a9481}
+.GRAY{background:#e5ab42}
+.REVERSED{background:#d36751}
+.INVALID{background:#8291a6}
+.countgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;margin-bottom:10px;color:#465d76;font-size:13px}
+.countgrid span i{width:8px;height:8px;border-radius:2px;margin-right:6px}
+.countgrid b{margin-left:auto;color:#192e43;font:600 14px var(--mono)}
+.method{font-size:12px;color:#586d83;gap:8px;line-height:1.7}
+.scrolltable{overflow:auto;flex:1}
+.stat-table table{min-width:530px;table-layout:auto;white-space:nowrap;min-height:220px}
+.stat-table :is(td,th){padding:9px 6px;width:auto;font-variant-numeric:tabular-nums}
+.stat-table tbody{font-size:13px}
+.stat-table td b{color:var(--teal)}
+.stat-table td>svg{vertical-align:middle}
+.bar .analysisBtn{width:auto;padding:0 12px;color:#076e65;border-color:#a3d8ce}
+.app:has(.analysis){height:auto;min-height:100dvh}
+.app:has(.analysis) main{margin-top:0}
+.app:has(.analysis) aside{position:sticky;top:0;align-self:start;height:calc(100dvh - 62px);overflow:auto}
+@media(max-width:1280px){.drawer:has(.analysis) aside{position:fixed;height:100dvh}}
+@media(max-width:970px){
+ .settings{gap:12px 20px}
+ .settings h2{display:none}
+ .statsPane{grid-template-columns:1fr}
+ .bar{gap:8px}
+}
+@media(max-width:650px){
+ .settings{padding:12px}
+ .settings label{font-size:12px;gap:5px}
+ .settings select{min-width:56px}
+ .bar{flex-wrap:wrap;height:auto;padding:10px 0}
+ .bar h1{width:auto}
+ .bar .caseNo{display:none}
+ .bar .spacer{display:block;flex-basis:50%}
+ .bar .reset span,.bar .primary svg{display:none}
+ .bar .reset{width:34px;padding:0}
+ .bar .primary,.bar .switch button{padding:0 9px}
+ .bar .analysisBtn{order:-1;position:absolute;right:14px;top:67px}
+ .analysis{gap:10px}
+ .stat-table td:first-child,.stat-table th:first-child{position:sticky;left:0;background:#f3f8fb}
+ .stat-table .active td:first-child{background:#d6f1eb}
+}
+@media(max-width:650px){
+ .stat-table table,.stat-table tbody{display:block;width:100%;min-width:0}
+ .stat-table tbody{display:grid;grid-template-columns:1fr 1fr}
+ .stat-table thead{display:none}
+ .stat-table tr{display:grid;grid-template-columns:1fr 1fr;padding:9px 12px;gap:4px;border:1px solid #edf1f5}
+ .stat-table td{font-size:12px;padding:2px 0;text-align:left;border:0;background:none!important}
+ .stat-table td:first-child{position:relative;font-weight:bold;color:var(--teal)}
+ .stat-table td:nth-child(3),.stat-table td:nth-child(5),.stat-table td:nth-child(6){grid-column:1/-1}
+ .stat-table td:nth-child(4){grid-column:1/-1;grid-row:2;font-size:18px}
+ .stat-table td:nth-child(5){font-size:11px}
+ .stat-table td:not(:nth-child(4)):before{content:attr(data-col);font:11px sans-serif;color:#61768b;display:block;margin-bottom:2px;white-space:normal}
+ .stat-table td:nth-child(4):after{content:attr(data-col);font:11px sans-serif;margin-left:4px}
+ .bar .analysisBtn{position:static;order:0;width:auto;padding:0 8px}
+ .bar h1{flex:1}
+ .bar .spacer{display:none}
+ .bar .switch{order:2}
+ .bar .primary{order:3}
+ .bar{display:grid;grid-template-columns:1fr auto auto}
+ .bar .switch{grid-column:1/3;justify-self:start}
+ .bar .primary{grid-column:3}
+ .bar .caseNo{display:none}
+}

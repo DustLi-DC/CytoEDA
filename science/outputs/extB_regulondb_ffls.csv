@@ -1,0 +1,9 @@
+motif_class,subtype,x_tf,y_tf,z_gene,sign_xy,sign_yz,sign_xz,evidence_xy,evidence_yz,evidence_xz,source_version
+C-FFL,C1-FFL,CRP,AraC,araE,+,+,+,Confirmed,Strong,Strong,RegulonDB_14.5.1_RDBECOLIDLF00005
+C-FFL,C1-FFL,CRP,AraC,araF,+,+,+,Confirmed,Confirmed,Confirmed,RegulonDB_14.5.1_RDBECOLIDLF00005
+C-FFL,C1-FFL,CRP,AraC,araG,+,+,+,Confirmed,Confirmed,Confirmed,RegulonDB_14.5.1_RDBECOLIDLF00005
+C-FFL,C1-FFL,CRP,AraC,araH,+,+,+,Confirmed,Strong,Confirmed,RegulonDB_14.5.1_RDBECOLIDLF00005
+I-FFL,I3-FFL,CRP,AraC,xylA,+,-,+,Confirmed,Weak,Weak,RegulonDB_14.5.1_RDBECOLIDLF00005
+I-FFL,I3-FFL,CRP,AraC,xylB,+,-,+,Confirmed,Strong,Weak,RegulonDB_14.5.1_RDBECOLIDLF00005
+I-FFL,I3-FFL,CRP,AraC,xylZ,+,-,+,Confirmed,Strong,Weak,RegulonDB_14.5.1_RDBECOLIDLF00005
+C-FFL,C1-FFL,CRP,AraC,ygeA,+,+,+,Confirmed,Strong,Strong,RegulonDB_14.5.1_RDBECOLIDLF00005

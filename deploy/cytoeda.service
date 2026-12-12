@@ -1,0 +1,18 @@
+[Unit]
+Description=CytoEDA release verification service
+After=network.target
+
+[Service]
+User=cytoeda
+Group=cytoeda
+WorkingDirectory=/srv/cytoeda
+ExecStart=/srv/cytoeda/.venv/bin/python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --workers 1
+Environment=PYTHONDONTWRITEBYTECODE=1
+Restart=on-failure
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

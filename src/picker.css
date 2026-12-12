@@ -1,0 +1,24 @@
+.languagePicker{display:inline-flex;align-items:center;position:relative;flex:none;color:#20344d}
+body .languagePicker button.pickLanguage{gap:7px;background:white;border:1px solid #bdcad3;padding:0 10px;min-height:34px;display:flex;font:14px "Segoe UI","Microsoft YaHei UI",sans-serif}
+.pickLanguage:focus-visible{outline:2px solid #2563eb;outline-offset:1px}
+.pickLanguage svg:last-child{width:14px}
+.pickLanguage .langCode{display:none}
+.languageOptions{position:absolute;top:calc(100% + 7px);inset-inline-end:0;z-index:16;background:white;border:1px solid #d4dce3;box-shadow:0 8px 22px #10213626;border-radius:8px;padding:6px;width:206px}
+[dir=rtl] .languagePicker .languageOptions{left:0;right:auto}
+.languageOptions small{display:block;padding:8px 9px;color:#5c6979}
+.languageOptions small:last-child{margin-top:5px;border-top:1px solid #e1e5eb;padding-top:12px}
+body .languagePicker .languageOptions button[role=option]{display:flex;gap:4px;width:100%;justify-content:flex-start;padding:9px 10px;border:none;background:white;color:#11253a;font-weight:400}
+body .languagePicker .languageOptions button:is([aria-selected=true],:hover,:focus-visible){background:#f3f6f9;outline-offset:-2px}
+.languageOptions button svg{color:#0f766e;margin-left:auto}
+@media(max-width:1200px){
+ .pickLanguage .langName{display:none}.pickLanguage .langCode{display:inline}
+}
+@media(max-width:880px){
+ header .pickLanguage :is(.langCode,svg:last-child){display:none}
+ header .languagePicker button.pickLanguage{padding:0 6px}
+ header .languageOptions{position:fixed;top:50px;right:10px}
+}
+@media(max-width:620px){
+ .studioTop .pickLanguage .langName{display:inline}
+ .studioTop .pickLanguage .langCode{display:none}
+}

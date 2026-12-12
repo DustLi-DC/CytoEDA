@@ -1,0 +1,105 @@
+.app .bar button.launchLogic{width:auto;color:#0f766e;padding:0 12px;border-color:#a3d8ce;background:#f0fbf9}
+.logicLab{--line:#d8e2ea;--ink:#162c42;background:#f7f9fc;min-height:100dvh;display:flex;flex-direction:column;color:var(--ink)}
+.logicLab :is(button,select,input){min-width:0;font-size:13px}
+.logicTop,.logicTop h1,.logicLab h2,.logicLab button,.netTools,.logicNote,.netFoot,.netBits,.logicHUD,.pinRow,.addGroup,.varSwitch,.logicGroup label,.examples{display:flex;align-items:center;gap:8px}
+.logicTop{padding:12px 20px;border-bottom:1px solid var(--line);background:white}
+.logicTop h1{font-size:17px;color:var(--teal);margin-inline-start:10px}
+.netFormat{display:flex;gap:4px;align-items:center;padding-inline-end:10px;border-inline-end:1px solid #d3e0e9}
+.logicLab .netFormat select{width:108px}
+.logicLab .netFormat button:not(.primary,.targetBit,.zoom button,.truth td button){color:#0f766e;background:#f0fbf9;border-color:#a3d8ce}
+.logicLab h2{font-size:15px}
+.logicLab button:not(.primary,.targetBit,.zoom button,.truth td button),.logicLab select,.logicGroup form label{border:1px solid #cbd7e1;background:white;padding:8px 11px;border-radius:7px;min-height:34px}
+.logicLab button:not(.primary):hover:not(:disabled){background:#edf8f6}
+.logicLab button[aria-pressed=true]:not(.primary,.targetBit,.zoom button,.truth td button){background:#e4f7f3;color:#086b61;border-color:#71b7b0}
+.logicLab button:disabled{opacity:.55}
+.logicBody{flex:1;display:grid;grid-template-columns:clamp(258px,20vw,330px) minmax(0,1fr) clamp(286px,23vw,376px)}
+.logicLeft{border-inline-end:1px solid var(--line);background:white}
+.logicGroup{display:flex;flex-direction:column;gap:13px;padding:20px 17px;border-bottom:1px solid var(--line)}
+.logicGroup.hint{border:0}
+.logicLab small{font-size:12px;line-height:1.65;color:#52677c}
+.logicGroup .pending{color:#a55217}
+.varSwitch button,.addGroup button{flex:1;font-family:var(--mono)}
+.logicLab form label{font:15px var(--mono);white-space:nowrap}
+.logicLab form label:focus-within{outline:2px solid #4983e5}
+.logicLab input#formula{width:100%;border:none;outline:none;cursor:text;font:16px var(--mono)}
+.opLegend{font:12px var(--mono);padding:10px 0 14px;color:#536880}
+.logicLab .compile{width:100%}
+.logicLab .examples{flex-wrap:wrap;gap:5px}
+.logicLab .examples button:not(.primary,.targetBit,.zoom button,.truth td button){padding:4px 7px;font:12px var(--mono);min-height:28px;background:#f8fbfd}
+.logicLab select{width:100%;color:var(--ink);font:14px var(--mono);cursor:pointer;direction:ltr}
+.logicLab .pinRow{justify-content:space-between;font-size:13px}
+.pinRow select{max-width:55%}
+.removeGate:not(:disabled){color:#b43d40}
+.logicMid{display:flex;flex-direction:column;min-width:0}
+.netTools{padding:10px 14px;background:white;border-bottom:1px solid var(--line)}
+.netTools code{white-space:nowrap}
+.logicCanvas{position:relative;flex:1;min-height:390px;direction:ltr;background:radial-gradient(#c7d5df 1px,transparent 1.2px) center/18px 18px,#f8fafc}
+.net{position:absolute;top:65px;width:100%;height:calc(100% - 132px);cursor:grab;touch-action:none;user-select:none}
+.logicNode{cursor:move}
+.nodeBase{fill:white;stroke:#aabfce;filter:drop-shadow(0 2px 2px #1b466612)}
+.chosenNode .nodeBase,.logicNode:hover .nodeBase{stroke:#138379;stroke-width:2}
+.socket{cursor:crosshair}
+.contact{stroke:#86a1b6;stroke-width:2;fill:#fff}
+.socket:hover .contact,.socket.lit .contact,.socket:focus .contact{fill:#0f766e;stroke:#0f766e}
+.socket.ready .contact{stroke:#2479df;fill:#dbeafe}
+.logicHUD,.netFoot,.logicNote{justify-content:space-between}
+.logicHUD{position:absolute;top:18px;left:50%;transform:translateX(-50%);border:1px solid var(--line);border-radius:8px;background:#fff;padding:9px 14px;box-shadow:0 3px 8px #2239580a;white-space:nowrap;font:14px var(--mono)}
+.logicHUD i{height:14px;border-inline-end:1px solid var(--line)}
+.logicHUD b{color:var(--teal)}
+.netFoot{position:absolute;bottom:16px;inset-inline:15px;flex-wrap:wrap}
+.netBits{gap:5px}
+.netBits button{font:13px var(--mono)}
+.logicNote{justify-content:flex-start;padding:15px;border-top:1px solid var(--line);background:white;color:#536c80;font-size:13px}
+.logicNote.warning{color:#9e411f;background:#fff5e8}
+.logicRight{border-inline-start:1px solid var(--line);padding:15px;display:flex;flex-direction:column;gap:14px}
+.logicRight section{padding:16px;gap:15px}
+.logicRight h2 b{margin-inline-start:auto;font:600 15px var(--mono)}
+.logicLab .ok,.logicLab .ok svg{color:#087469}
+.logicLab .diff,.logicLab .diff svg{color:#bd511d}
+.totals{display:grid;grid-template-columns:repeat(3,1fr);padding-top:13px;border-top:1px solid #ebf0f3;text-align:center;font-size:12px;color:#586f84}
+.totals div{display:flex;flex-direction:column;justify-content:space-between}
+.totals strong{display:block;font:600 23px var(--mono);color:#213850;margin-top:6px}
+.totals div+div{border-inline-start:1px solid var(--line)}
+.truth table{height:auto;flex:none}
+.truth :is(td,th):last-child{width:23%}
+.truth :is(td,th){height:40px;width:auto;padding:3px 2px}
+.truth td button{display:inline-flex;font:14px var(--mono);min-width:32px;padding:4px}
+.truth .targetBit{color:#0b7267;background:#e5f7f3;border:1px solid #acded6;border-radius:6px}
+.logicLab .truth button.fromTable{color:#096a62;border-color:#8bcac1}
+[dir=rtl] .logicTop .leave svg{transform:scaleX(-1)}
+@media(max-height:800px) and (min-width:961px){
+ .logicGroup{gap:10px;padding:14px}
+ .logicRight section{padding:14px;gap:12px}
+ .truth :is(td,th){height:35px}
+}
+@media(max-width:1100px){
+ .logicLab .netBits button:not(.primary,.targetBit,.zoom button,.truth td button){padding:6px}
+ .netFoot{inset-inline:8px}
+ .logicBody{grid-template-columns:240px minmax(0,1fr) 268px}
+}
+@media(max-width:960px){
+ .logicBody{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .logicMid{grid-area:1/1/2/3}
+ .logicTop{flex-wrap:wrap;padding:10px}
+ .logicTop h1{font-size:15px}
+ .logicCanvas{min-height:435px}
+}
+@media(max-width:600px){
+ .app .bar button.launchLogic{padding:0 6px}
+ .logicBody{display:flex;flex-direction:column}
+ .logicMid{order:-1}
+ .logicTop{gap:5px}
+ .logicTop .spacer{flex-basis:100%}
+ .logicTop h1{font-size:14px;margin:0}
+ .logicTop .leave{white-space:normal}
+ .logicLab .logicTop button:not(.primary,.targetBit,.zoom button,.truth td button){padding:6px 8px}
+ .logicCanvas{min-height:345px}
+ .netTools{padding:8px;flex-wrap:wrap;gap:5px}
+ .netFoot{justify-content:center;bottom:7px}
+ .net{top:42px;height:calc(100% - 123px)}
+ .logicHUD{top:6px}
+ .logicGroup{padding:13px;gap:9px}
+ .logicRight{padding:10px}
+ .logicLab .netTools button:not(.primary,.targetBit,.zoom button,.truth td button){padding:6px}
+ .netTools code{font-size:11px;padding:4px}
+}

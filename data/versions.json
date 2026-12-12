@@ -1,0 +1,10 @@
+{
+  "active":"teaching-1",
+  "releases":{
+    "teaching-1":{
+      "cases.json":"541bf07febaa25bfe2da9fcf209a184cec7dfea25daea9b18654e04f5ef1a7ac",
+      "frames.mjs":"faa0466b7f768e09f5821ef912000a407d1cc6498d5dff7d229bf44564dab425",
+      "references.json":"1e01f85ce552ab7135a3e004245561f468d8656c7663cc163bd6d8015d5dc91b"
+    }
+  }
+}

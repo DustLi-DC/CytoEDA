@@ -1,0 +1,38 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+
+# Build & standalone artifacts (reproducible via `npm run build`)
+dist/
+dev-dist/
+
+# Python & Numba caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.nbc
+*.nbi
+.pytest_cache/
+
+# Raw third-party downloads (reproducible via `python backend/etl/fetch_and_build_db.py`)
+backend/data/raw/
+
+# Legacy fixture dumps & internal scratchpads
+science/outputs/0.6.0/
+science/outputs/0.7.0/
+science/outputs/0.8.0/
+science/outputs/fixtures/
+science/outputs/trials.csv
+science/outputs/baseline.csv
+science/outputs/summary.json
+science/outputs/performance-*.json
+science/outputs/performance.json
+CODEX_HANDOFF.md
+
+# OS / Editor / Local overrides
+*.local
+.env
+.env.*
+.DS_Store
+Thumbs.db

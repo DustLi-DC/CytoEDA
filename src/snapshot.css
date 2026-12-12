@@ -1,0 +1,158 @@
+.production .logicRight:has(.snapScope){
+ --available:calc(100dvh / var(--density) - 61px - 4 * var(--gap));
+}
+.production .logicRight .snapScope{height:max(210px,calc(var(--available)*.385));gap:4px}
+.snapScope>svg{min-height:0;flex:1;width:100%;cursor:crosshair;touch-action:none;user-select:none}
+.snapScope svg,.snapUnits svg,.snapScope text,.snapUnits text{direction:ltr}
+.snapScope text,.snapUnits text{font:10.5px "Segoe UI",sans-serif;fill:#46586c}
+.snapScope h2 small,.snapMatrix h2 small{margin-inline-start:auto;color:#526679;font:11px var(--mono)}
+.scopeKey,.matrixDetail,.gridFoot{display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:11px;color:#536577;font-variant-numeric:tabular-nums}
+.scopeKey b,.matrixDetail b{color:#0f6e66}
+.scopeKey span:before{content:"";display:inline-block;margin-right:5px;vertical-align:middle;width:13px;background:#08776c;height:2px}
+.scopeKey span:last-child:before{background:#76b4aa}
+.production .logicRight .snapMatrix{min-height:max(184px,calc(var(--available)*.3));gap:6px;padding:10px}
+.snapMatrix table{height:auto;table-layout:auto}
+.snapMatrix :is(th,td){width:auto;height:23px;padding:1px 2px;line-height:1.17;font-size:11px}
+.snapMatrix td{white-space:nowrap}
+.snapMatrix td:last-child{letter-spacing:-.35px}
+.production .snapMatrix button.snapRow:not(.primary,.targetBit,.zoom button,.truth td button){border:0;background:none;padding:2px 4px;min-height:21px}
+.snapBadge{font:10px "Segoe UI",sans-serif;display:inline-flex;background:#fff3de;color:#864813;padding:2px 6px;border-radius:11px;border:1px solid #ebc991}
+.snapBadge.PASS{background:#e4faf1;color:#14674d;border-color:#92cdb7}
+.snapBadge.FAIL{background:#ffeaf0;color:#a41c44;border-color:#e8a0ae}
+.matrixDetail{border-top:1px solid #dce4e9;padding-top:6px;flex-wrap:wrap}
+.matrixDetail strong{color:#af3050}
+.snapPair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap);height:max(184px,calc(var(--available)*.315))}
+.production .logicRight .snapPair>.card{padding:9px 11px;gap:5px}
+.production .snapPair .card h2{font-size:12px;min-height:19px}
+.snapUnits svg{flex:1;width:100%;min-height:0}
+.snapUnits small,.heatCells small{font-size:10px;color:#47576b;text-align:center}
+.production .snapPair button.paletteSwitch:not(.primary,.targetBit,.zoom button,.truth td button){
+ margin-inline-start:auto;min-height:20px;padding:1px 4px;border:0;color:var(--teal)
+}
+.heatBody{display:flex;flex:1;min-height:0;padding:3px 5px 14px 0;gap:16px}
+.heatCells{display:grid;position:relative;gap:1.5px;flex:1}
+.production .heatCells button:not(.primary,.targetBit,.zoom button,.truth td button){padding:0;min-height:0;min-width:0;border:none;border-radius:.6px;transition:none}
+.snapOutput{direction:ltr}
+.heatCells button:is(:focus-visible,:hover){outline:1px solid #19344e;box-shadow:inset 0 0 0 1px white;z-index:1}
+.heatCells small{position:absolute;line-height:11px}
+.yAxis{writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;font-size:10px;color:#384963}
+.heatMaxY{right:calc(100% + 3px);top:-3px}
+.heatMinY{right:calc(100% + 3px);bottom:0}
+.heatMaxX{right:-2px;top:calc(100% + 2px)}
+.heatMinX{left:-2px;top:calc(100% + 2px)}
+.heatX{left:50%;transform:translateX(-50%);top:calc(100% + 2px)}
+.production .gridFoot select{font:10px "Segoe UI",sans-serif;flex:1;min-width:0;max-width:130px;min-height:20px;padding:1px 0;color:#33465a;border-radius:4px}
+.gridFoot span{font:10px var(--mono)}
+.gridFoot i{width:7px;height:7px;display:inline-block;border-radius:2px;margin-right:4px}
+.gridDetail{margin:auto;padding:20px 22px;width:min(340px,90vw);border:1px solid #b7c6d1;border-radius:11px;color:#1f354c;box-shadow:0 12px 50px #18334e26}
+.gridDetail::backdrop{background:#15354a44}
+.gridDetail p{font-size:13px;margin:10px 0}
+.gridDetail strong{color:var(--teal);font:600 14px var(--mono)}
+.gridDetail strong.FAIL{color:#ab2247}
+.gridDetail h2{justify-content:space-between}
+@container(max-width:395px){
+ .production .logicRight .snapMatrix,.production .logicRight .snapScope{padding:7px}
+ .snapMatrix :is(th,td),.scopeKey,.matrixDetail,.snapScope h2 small,.snapMatrix h2 small{font-size:10px}
+ .snapBadge{padding:1px 3px}
+ .production .logicRight .snapPair>.card{padding:7px}
+ .production .snapPair .card h2{font-size:11px}
+}
+@container(max-width:339px){
+ .snapMatrix table{font-family:"Segoe UI",sans-serif}
+ .snapMatrix :is(td,th){font-family:inherit;padding:0}
+ .scopeKey span:before{display:none}
+ .production .logicRight .snapMatrix{padding-inline:4px}
+ .snapPair{gap:6px}
+ .gridFoot span{font-size:9px}
+ .snapUnits small{font-size:9px}
+}
+@media(max-width:1230px) and (min-width:961px){
+ .production .studioTop{gap:5px;padding-inline:9px}
+ .production .studioTop:has(.snapStrip){flex-wrap:wrap;padding-block:7px}
+ .production .studioTop .snapStrip{order:3}
+}
+@media(max-width:960px){
+ .production .studioTop{padding-block:7px}
+ .production .logicRight:has(.snapScope){--available:calc(100dvh - 204px)}
+}
+@media(max-width:780px){
+ .production .logicRight:has(.snapScope){--available:655px}
+}
+@media(max-width:420px){
+ .production .timeBar>span{font-size:10px}
+ .production .studioTop .snapStrip button[data-mode]{font-size:11px}
+}
+@container(min-width:416px){
+ .snapMatrix :is(td,th),.scopeKey,.matrixDetail{font-size:11.5px}
+ .snapUnits small,.production .gridFoot select,.gridFoot span{font-size:11px}
+}
+.production .snapMatrix tr.active td button.snapRow{color:#075f57;font-weight:700}
+@media(min-width:961px) and (max-width:1230px){
+ .production .studioTop:has(.snapStrip) .presetStrip button[aria-pressed]{padding-inline:6px!important;font-size:11px!important}
+}
+.production .studioActions button.offlineAction:not(.primary,.targetBit,.zoom button,.truth td button){
+ height:29px;min-height:29px;padding:3px 8px;gap:6px;font-size:12px;color:#34505d
+}
+.offlineAction svg{width:15px;height:15px;color:#587284}
+.snapshotInfo{border-top:1px solid #d7e1e7;padding-top:14px;display:flex;flex-direction:column;gap:8px}
+.snapshotInfo small,.noSnapshot{color:#546980;font-size:12px;line-height:1.5}
+.snapshotInfo button.offlineAction{font-size:12px;white-space:normal}
+.offlineNotice{padding:20px;margin:auto;max-width:min(390px,92vw);max-height:86dvh;border-radius:12px;border:1px solid #cddae0;color:#173043;box-shadow:0 10px 40px #1e425426}
+.offlineNotice .dialogTitle{justify-content:space-between}
+.offlineNotice #offlineMessage{font-size:14px;line-height:1.65;color:#334b61;margin:12px 0 16px}
+.parameterSource,.snapshotValues div{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.parameterSource{background:#ebf7f5;padding:6px 8px;border-radius:6px;color:#126c64;font-weight:600;font-size:12px}
+.parameterSource bdi{white-space:nowrap}
+.snapshotValues{margin:4px 0;font-size:12px}
+.snapshotValues div{padding:5px 1px;color:#4a6171}
+.snapshotValues dd{font:600 13px var(--mono);color:#1e3447;margin:0}
+@media(max-width:1330px){
+ .production .studioActions .offlineAction span{display:none}
+ .production .studioActions button.offlineAction:not(.primary,.targetBit,.zoom button,.truth td button){padding-inline:6px}
+}
+@media(max-width:380px){
+ .production .studioTop .studioActions:has(.offlineAction){gap:2px}
+ .production .studioActions:has(.offlineAction) .downloadMenu summary{padding-inline:4px;gap:3px}
+}
+.production .studioActions button.runLiveBtn:not(.primary,.targetBit,.zoom button,.truth td button){
+ height:29px;min-height:29px;padding:3px 9px;gap:6px;font-size:12px;color:#0f6e66;background:#e8f7f4;border:1px solid #9bd5cb
+}
+.production .studioActions button.runLiveBtn:hover:not(:disabled){background:#d4f1eb}
+.production .studioActions button.cancelLiveBtn:not(.primary,.targetBit,.zoom button,.truth td button){
+ height:29px;min-height:29px;padding:3px 8px;gap:4px;font-size:12px;color:#a41c44;background:#fff0f4;border:1px solid #e7a5b5
+}
+.runLiveBtn svg,.cancelLiveBtn svg{width:15px;height:15px}
+@media(max-width:1330px){
+ .production .studioActions .runLiveBtn span,.production .studioActions .cancelLiveBtn span{display:none}
+ .production .studioActions button.runLiveBtn:not(.primary,.targetBit,.zoom button,.truth td button),
+ .production .studioActions button.cancelLiveBtn:not(.primary,.targetBit,.zoom button,.truth td button){padding-inline:6px}
+}
+.liveControls{display:flex;flex-direction:column;gap:8px;margin-top:2px}
+.paramRow{display:flex;flex-direction:column;gap:3px;font-size:12px;color:#3d5366}
+.paramRow>span{display:flex;justify-content:space-between;align-items:center}
+.paramVal{font:600 12px var(--mono);color:#0f6e66}
+.paramRow input[type=range]{width:100%;accent-color:var(--teal);margin:0}
+.paramInline{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:12px;color:#3d5366}
+.repeatGroup{display:flex;gap:3px}
+.production .repeatGroup button:not(.primary,.targetBit,.zoom button,.truth td button){
+ padding:3px 7px;min-height:24px;font:11px var(--mono);border:1px solid #c6d5df;border-radius:5px;background:white;color:#344a5e
+}
+.production .repeatGroup button[aria-pressed=true]:not(.primary,.targetBit,.zoom button,.truth td button){
+ background:var(--teal);color:white;border-color:var(--teal)
+}
+.allocBox{border-top:1px solid #dce6ec;padding-top:10px;margin-top:4px;display:flex;flex-direction:column;gap:7px}
+.allocBox h3{display:flex;align-items:center;gap:6px;font-size:12.5px;margin:0;color:#22384c}
+.allocBox h3 svg{width:14px;height:14px;color:var(--teal)}
+.allocSelect{display:flex;flex-direction:column;gap:4px;font-size:11.5px;color:#4a6171}
+.allocSelect select{font:12px "Segoe UI",sans-serif;padding:5px 7px;border:1px solid #c4d3de;border-radius:6px;background:white;color:#1f3549}
+.production button.allocateParts:not(.primary,.targetBit,.zoom button,.truth td button){
+ justify-content:center;gap:6px;padding:6px 10px;min-height:31px;font-size:12px;font-weight:600;color:#0f6e66;background:#ebf7f5;border:1px solid #96d3c8;border-radius:7px
+}
+.production button.allocateParts:hover:not(:disabled){background:#d9f1ec}
+.allocSummary{display:flex;justify-content:space-between;gap:6px;font:11.5px var(--mono);color:#3a5064;background:#f5f9fb;padding:5px 8px;border-radius:6px;border:1px solid #dce6ec}
+.allocWarn{color:#a41c44;font-family:inherit}
+.allocTags{display:flex;flex-wrap:wrap;gap:4px}
+.allocTag{font:10.5px var(--mono);padding:2px 6px;border-radius:5px;background:#eaf7f4;color:#0e675e;border:1px solid #b5dfd7}
+.snapLiveSummary{overflow:auto}
+.snapLiveSummary h2{display:flex;align-items:center;gap:6px}
+.snapLiveSummary h2 svg{width:14px;height:14px;color:var(--teal)}

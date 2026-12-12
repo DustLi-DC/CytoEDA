@@ -1,0 +1,143 @@
+:root{--teal:#0f766e;--border:#d7e2eb;--mono:Consolas,"Courier New",monospace;font-variant-numeric:tabular-nums}
+.lucide{stroke-width:1.55}
+.production{height:100dvh;min-height:610px}
+.studioTop,.studioTop h1,.presetStrip,.studioActions,.downloadMenu summary,.dialogTitle,.projectDialog form,.savedGraph,.rowStepper,.badProject{display:flex;align-items:center;gap:9px}
+.studioTop{position:relative;z-index:5;padding:13px 20px;border-bottom:1px solid var(--line);background:white;justify-content:space-between}
+.studioTop h1{font-size:23px;color:var(--teal);letter-spacing:-.6px}
+.studioTop h1 svg{width:33px;height:33px}
+.studioTop code{background:#ecfaf7;color:#106f64;border:1px solid #b6dfd9;font:12px var(--mono);letter-spacing:0}
+.presetStrip{gap:2px;border:1px solid #c6d4df;padding:3px;border-radius:9px;box-shadow:0 2px 4px #293a4f08}
+.logicLab.production .presetStrip button:not(.primary,.targetBit,.zoom button,.truth td button){padding:6px 13px;min-height:31px;border:0;font-weight:500}
+.logicLab.production .presetStrip button[aria-pressed=true]:not(.primary,.targetBit,.zoom button,.truth td button),.downloadMenu summary{color:white;background:var(--teal)}
+.downloadMenu{position:relative}
+.downloadMenu summary{list-style:none;cursor:pointer;height:36px;padding:0 12px;border-radius:7px;font-size:13px}
+.downloadMenu>div{position:absolute;top:44px;inset-inline-end:0;padding:5px;background:white;min-width:186px;border:1px solid var(--line);border-radius:10px;box-shadow:0 9px 28px #142c4324}
+.studioTop .downloadMenu button:not(.primary,.targetBit,.zoom button,.truth td button){justify-content:flex-start;width:100%;border:0;padding:10px}
+.production .logicBody{--start:var(--studio-left);--end:min(var(--studio-right),42vw);grid-template-columns:var(--start) minmax(0,1fr) var(--end);min-height:0;grid-template-rows:minmax(0,1fr)}
+.production.leftClosed .logicBody{--start:0px}
+.production.rightClosed .logicBody{--end:0px}
+.production .logicLeft{grid-column:1}
+.production .logicRight{grid-column:3;gap:11px;padding:13px}
+.production .logicMid{grid-area:1/2;min-height:0}
+.production .logicCanvas{min-height:180px}
+.production :is(.logicLeft,.logicRight){position:relative;overflow:auto;min-width:0;scrollbar-width:thin}
+.production :is(.logicLeft,.logicRight)>*{flex:none}
+.production .dividerHandle{position:absolute;width:7px;top:0;bottom:0;touch-action:none;cursor:col-resize;z-index:1}
+.production .dividerHandle.left{inset-inline-end:0}
+.production .dividerHandle.right{inset-inline-start:0}
+.production .dividerHandle:is(:hover,:focus-visible){background:#0f766e29}
+.production.leftClosed .logicLeft,.production.rightClosed .logicRight,.production .closeTools,.panelOverlay{display:none}
+.production .logicRight .card{padding:13px 15px;gap:10px;border-radius:10px;box-shadow:0 2px 4px #23385408}
+.production .logicRight h2{font-size:14px}
+.production .truth td,.production .truth th{height:34px}
+.production .totals{padding-top:8px}
+.production .totals strong{font-size:21px;margin-top:4px}
+.production .signals .toggleView:not(.primary,.targetBit,.zoom button,.truth td button){margin-inline-start:auto;padding:3px 6px;min-height:26px;font-size:12px;color:var(--teal)}
+.signalViewport{max-height:clamp(115px,21vh,225px);overflow-y:auto;scrollbar-width:thin}
+.signals .signalViewport svg{display:block;width:100%;max-height:clamp(115px,21vh,225px);font:12px var(--mono)}
+.signals .vectorHit{cursor:pointer}
+.vectorHit:hover{fill:#0b766e0b}
+.rowStepper{justify-content:center;background:#f8fafc;padding:9px 13px;gap:5px;flex-wrap:wrap;border-top:1px solid #e2e8f0}
+.production .rowStepper button:not(.primary,.targetBit,.zoom button,.truth td button){font:13px var(--mono);padding:5px 8px;min-height:30px;min-width:30px}
+.production .rowStepper button.mismatchBit{color:#a6381e;text-decoration:underline wavy}
+.production .rowStepper button.openBit{color:#a16011;text-decoration:underline dotted}
+.production .logicNote{font-size:12px;padding:11px 15px}
+.production .logicHUD{font-family:inherit}
+.production .logicHUD b{font-family:var(--mono)}
+.logicLab .projectDialog{padding:18px;max-height:82vh}
+.dialogTitle{justify-content:space-between;margin-bottom:16px}
+.projectDialog textarea,.projectDialog input{border-radius:7px;border:1px solid #b8cbd6;padding:8px;font:14px var(--mono);width:100%;cursor:text}
+.projectDialog textarea{resize:vertical;height:112px;word-break:break-all}
+.projectDialog p{color:#52677c;line-height:1.6}
+.projectDialog p[role=alert]{color:#9b4913}
+.savedGraph{margin-block:6px}
+.savedGraph button:first-child{flex:1;white-space:normal;word-break:break-word}
+.badProject{position:fixed;inset-block-start:12%;width:min(92%,480px);left:50%;transform:translateX(-50%);border:1px solid #edca9d;border-radius:9px;padding:15px;background:#fff6e4;box-shadow:0 4px 18px #23405e29;z-index:20}
+@media(max-height:820px){
+ .production .logicRight{padding:9px;gap:8px}
+ .production .logicRight .card{padding:10px 13px;gap:7px}
+ .production .truth :is(td,th){height:29px;padding-block:1px}
+ .production .truth td button{padding-block:2px}
+ .production .totals{padding-top:5px}
+ .production .totals strong{font-size:18px}
+ .production .signals small{display:none}
+ .production .signals .signalViewport svg{max-height:129px}
+ .studioTop{padding-block:9px}
+}
+@media(max-width:1390px){
+ .studioActions .myGraphs span{display:none}
+ .logicLab.production .presetStrip button:not(.primary,.targetBit,.zoom button,.truth td button){padding-inline:9px}
+}
+@media(max-width:1280px){
+ .production .logicBody{--start:0px}
+ .production .closeTools{display:flex;margin:9px 12px 0}
+ .production .logicLeft{position:fixed;inset:0 auto 0 0;z-index:9;width:min(90%,310px);overflow-y:auto;display:block}
+ [dir=rtl] .production .logicLeft{right:0;left:auto}
+ .production .panelOverlay{display:block;position:fixed;inset:0;background:#152d4644;z-index:8;backdrop-filter:blur(2px)}
+ .production .dividerHandle.left{display:none}
+ .studioTop h1 code{display:none}
+}
+@media(max-width:1120px){
+ .studioTop{padding-inline:12px}
+ .studioActions .loadNet span{display:none}
+ .studioActions{gap:5px}
+ .studioTop h1{font-size:20px}
+}
+@media(max-width:960px){
+ .studioTop{flex-wrap:wrap;gap:8px}
+ .presetStrip{order:3;width:100%;justify-content:space-between}
+ .presetStrip button{flex:1}
+ .production .logicBody{grid-template-columns:0px minmax(0,1fr) var(--end)}
+ .production .logicRight{padding:7px}
+ .production .logicRight .card{padding:10px}
+ .production .netTools{padding:7px;gap:4px;flex-wrap:wrap}
+}
+@media(max-width:780px){
+ .production{height:auto}
+ .production .logicBody{display:flex;flex-direction:column}
+ .production .logicRight{display:flex;padding:10px}
+ .production .rightToggle,.production .dividerHandle.right{display:none}
+ .production .logicMid{order:0}
+ .production .logicCanvas{min-height:390px}
+ .production .signals .signalViewport svg{max-height:none}
+ .production .signalViewport{max-height:230px}
+ .studioTop h1{font-size:19px}
+ .studioActions{flex-wrap:wrap}
+ .production .logicRight .card{padding:14px}
+ .studioTop{padding:10px}
+ .production .logicRight .signals small{display:block}
+}
+@media(max-width:620px){
+ .studioTop h1{order:0;width:100%}
+ .studioTop .languagePicker{position:absolute;top:8px;inset-inline-end:10px}
+ .studioTop .studioActions{width:100%;justify-content:space-between;gap:4px}
+ .studioActions .myGraphs span,.studioActions .loadNet span{display:inline}
+ .production .presetStrip{overflow-x:auto;justify-content:flex-start}
+ .logicLab.production .presetStrip button:not(.primary,.targetBit,.zoom button,.truth td button){padding-inline:6px;font-size:12px}
+ .production .logicCanvas{min-height:330px}
+ .production .logicHUD{font-size:13px}
+ .production .netFoot{justify-content:center;gap:7px}
+ .production .netTools button:not(.primary,.targetBit,.zoom button,.truth td button){padding:6px}
+ .production .netTools code{font-size:11px}
+ .production .rowStepper{padding:7px 4px;gap:3px}
+ .production .rowStepper button:not(.primary,.targetBit,.zoom button,.truth td button){padding:4px 3px}
+ .production .net{height:calc(100% - 130px)}
+ .production .downloadMenu summary{padding:0 8px}
+}
+@media(max-width:480px){
+ .studioActions .myGraphs span,.studioActions .loadNet span{display:none}
+ .production .rowStepper button:not(.primary,.targetBit,.zoom button,.truth td button){font-size:11px;min-width:24px}
+ .production .netTools code{display:none}
+}
+.production .signals .stateMatrix svg{max-height:none}
+.production .logicRight .truth small{line-height:1.4}
+@media(min-width:1281px){.production .logicLeft{display:block}}
+@media(max-width:780px){.production.rightClosed .logicRight{display:flex}}
+@media(max-width:620px){.production .signals .toggleView{white-space:normal}}
+.reasonCard h2 code{margin-inline-start:auto}
+.reasonCard h2 button{font-size:12px;color:var(--teal)}
+.derivation{display:flex;flex-wrap:wrap;gap:4px 11px;color:#24495c;font:12px var(--mono)}
+.derivation span{white-space:nowrap}
+.drawerError{display:none}
+@media(max-width:1280px){.drawerError{display:block;padding:12px 14px;color:#a34415;background:#fff3dc}}
+@media(min-width:961px) and (max-height:820px){.production .reasonCard h2{font-size:13px}.reasonCard small{line-height:1.25}}

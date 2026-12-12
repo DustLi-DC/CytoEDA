@@ -1,0 +1,4 @@
+condition_id,label,mode,l_bg,c_scale,parts,horizon_min,transient_discard_frac,status,peak_count,mean_period_min,mean_amplitude_rpu,min_amplitude_ratio,ucf_version
+ideal,Ideal (no burden),ideal,0.0,0.0,P1_PhlF->S2_SrpR->B1_BM3R1,1800.0,0.35,SUSTAINED_OSCILLATION,5,254.5,3.5256,0.99989,Eco1C1G1T1@222827d30a28
+rc_moderate,"RC Moderate (L_bg=0.5, c=1.0)",resource_constrained,0.5,1.0,P1_PhlF->S2_SrpR->B1_BM3R1,1800.0,0.35,SUSTAINED_OSCILLATION,4,282.0,2.9805,0.99998,Eco1C1G1T1@222827d30a28
+rc_high,"RC High (L_bg=2.0, c=2.5)",resource_constrained,2.0,2.5,P1_PhlF->S2_SrpR->B1_BM3R1,1800.0,0.35,SUSTAINED_OSCILLATION,4,332.0,2.577,0.99991,Eco1C1G1T1@222827d30a28

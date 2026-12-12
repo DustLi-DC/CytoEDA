@@ -1,0 +1,198 @@
+{
+  "library_id": "std_nonlinear_catalog_v1",
+  "version": "1.0-seed",
+  "is_offline_seed": true,
+  "notes": "Standard Hill-type nonlinear transfer parameters for DAG simulation benchmarks.",
+  "parts": [
+    {
+      "part_id": "P1_PhlF",
+      "group": "PhlF",
+      "gate_type": "NOR",
+      "ymax": 3.92,
+      "ymin": 0.01,
+      "k_val": 0.03,
+      "n_hill": 4.0,
+      "c_weight": 0.085,
+      "gamma": 0.02,
+      "provenance": {
+        "ymax": "fitted_from_ucf",
+        "ymin": "fitted_from_ucf",
+        "k_val": "fitted_from_ucf",
+        "n_hill": "fitted_from_ucf",
+        "c_weight": "model_assumption",
+        "gamma": "model_assumption"
+      }
+    },
+    {
+      "part_id": "S1_SrpR",
+      "group": "SrpR",
+      "gate_type": "NOT",
+      "ymax": 2.85,
+      "ymin": 0.015,
+      "k_val": 0.05,
+      "n_hill": 3.8,
+      "c_weight": 0.065,
+      "gamma": 0.02,
+      "provenance": {
+        "ymax": "fitted_from_ucf",
+        "ymin": "fitted_from_ucf",
+        "k_val": "fitted_from_ucf",
+        "n_hill": "fitted_from_ucf",
+        "c_weight": "model_assumption",
+        "gamma": "model_assumption"
+      }
+    },
+    {
+      "part_id": "B1_BetI",
+      "group": "BetI",
+      "gate_type": "NOR",
+      "ymax": 3.12,
+      "ymin": 0.02,
+      "k_val": 0.045,
+      "n_hill": 3.5,
+      "c_weight": 0.075,
+      "gamma": 0.02,
+      "provenance": {
+        "ymax": "fitted_from_ucf",
+        "ymin": "fitted_from_ucf",
+        "k_val": "fitted_from_ucf",
+        "n_hill": "fitted_from_ucf",
+        "c_weight": "model_assumption",
+        "gamma": "model_assumption"
+      }
+    },
+    {
+      "part_id": "H1_HlyIIR",
+      "group": "HlyIIR",
+      "gate_type": "NOT",
+      "ymax": 2.41,
+      "ymin": 0.012,
+      "k_val": 0.07,
+      "n_hill": 3.2,
+      "c_weight": 0.055,
+      "gamma": 0.02,
+      "provenance": {
+        "ymax": "fitted_from_ucf",
+        "ymin": "fitted_from_ucf",
+        "k_val": "fitted_from_ucf",
+        "n_hill": "fitted_from_ucf",
+        "c_weight": "model_assumption",
+        "gamma": "model_assumption"
+      }
+    },
+    {
+      "part_id": "A1_AmtR",
+      "group": "AmtR",
+      "gate_type": "NOR",
+      "ymax": 3.4,
+      "ymin": 0.018,
+      "k_val": 0.06,
+      "n_hill": 3.0,
+      "c_weight": 0.095,
+      "gamma": 0.02,
+      "provenance": {
+        "ymax": "fitted_from_ucf",
+        "ymin": "fitted_from_ucf",
+        "k_val": "fitted_from_ucf",
+        "n_hill": "fitted_from_ucf",
+        "c_weight": "model_assumption",
+        "gamma": "model_assumption"
+      }
+    },
+    {
+      "part_id": "Q1_QacR",
+      "group": "QacR",
+      "gate_type": "NOR",
+      "ymax": 2.95,
+      "ymin": 0.014,
+      "k_val": 0.04,
+      "n_hill": 3.6,
+      "c_weight": 0.06,
+      "gamma": 0.02,
+      "provenance": {
+        "ymax": "fitted_from_ucf",
+        "ymin": "fitted_from_ucf",
+        "k_val": "fitted_from_ucf",
+        "n_hill": "fitted_from_ucf",
+        "c_weight": "model_assumption",
+        "gamma": "model_assumption"
+      }
+    },
+    {
+      "part_id": "L1_LitR",
+      "group": "LitR",
+      "gate_type": "NOT",
+      "ymax": 3.6,
+      "ymin": 0.022,
+      "k_val": 0.055,
+      "n_hill": 2.9,
+      "c_weight": 0.11,
+      "gamma": 0.02,
+      "provenance": {
+        "ymax": "fitted_from_ucf",
+        "ymin": "fitted_from_ucf",
+        "k_val": "fitted_from_ucf",
+        "n_hill": "fitted_from_ucf",
+        "c_weight": "model_assumption",
+        "gamma": "model_assumption"
+      }
+    },
+    {
+      "part_id": "I1_IcaRA",
+      "group": "IcaRA",
+      "gate_type": "NOR",
+      "ymax": 2.7,
+      "ymin": 0.01,
+      "k_val": 0.08,
+      "n_hill": 2.8,
+      "c_weight": 0.05,
+      "gamma": 0.02,
+      "provenance": {
+        "ymax": "fitted_from_ucf",
+        "ymin": "fitted_from_ucf",
+        "k_val": "fitted_from_ucf",
+        "n_hill": "fitted_from_ucf",
+        "c_weight": "model_assumption",
+        "gamma": "model_assumption"
+      }
+    },
+    {
+      "part_id": "P2_PhlF",
+      "group": "PhlF",
+      "gate_type": "NOR",
+      "ymax": 4.1,
+      "ymin": 0.015,
+      "k_val": 0.035,
+      "n_hill": 3.9,
+      "c_weight": 0.13,
+      "gamma": 0.02,
+      "provenance": {
+        "ymax": "fitted_from_ucf",
+        "ymin": "fitted_from_ucf",
+        "k_val": "fitted_from_ucf",
+        "n_hill": "fitted_from_ucf",
+        "c_weight": "model_assumption",
+        "gamma": "model_assumption"
+      }
+    },
+    {
+      "part_id": "S2_SrpR",
+      "group": "SrpR",
+      "gate_type": "NOR",
+      "ymax": 2.6,
+      "ymin": 0.012,
+      "k_val": 0.048,
+      "n_hill": 3.5,
+      "c_weight": 0.045,
+      "gamma": 0.02,
+      "provenance": {
+        "ymax": "fitted_from_ucf",
+        "ymin": "fitted_from_ucf",
+        "k_val": "fitted_from_ucf",
+        "n_hill": "fitted_from_ucf",
+        "c_weight": "model_assumption",
+        "gamma": "model_assumption"
+      }
+    }
+  ]
+}
